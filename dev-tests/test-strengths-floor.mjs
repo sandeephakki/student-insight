@@ -1,0 +1,23 @@
+// Strengths and floor: grouping rules, "not forced", and "not enough data".
+import assert from 'node:assert/strict';
+import { strengthsFloor, trendOf } from '../bal/common/strengths-floor.js';
+let n = 0; const ok = m => console.log(`PASS ${++n} ${m}`);
+const row = (subject, series, classAvg = null) => ({ subject, series, classAvg });
+assert.equal(trendOf([60, 70]), 10); assert.equal(trendOf([50, 52, 60, 70]), 14); assert.equal(trendOf([80]), 0); ok('trend: last-first for 2-3 marks, halves for 4+');
+const r = strengthsFloor([row('Maths', [92, 95, 96], 60), row('English', [38, 40, 41], 58), row('Science', [55, 60, 66], 58), row('Art', [70, 71])], 35);
+assert.equal(r.enough, true);
+assert.deepEqual(r.shine.map(x => x.subject), ['Maths']); assert.equal(r.shine[0].kind, 'shine');
+assert.deepEqual(r.steady.map(x => x.subject), ['English']); assert.equal(r.steady[0].kind, 'steady');
+assert.deepEqual(r.rise.map(x => x.subject), ['Science']); assert.equal(r.rise[0].kind, 'rise_up');
+assert.equal(r.best.subject, 'Maths'); ok('the 95/40 student: Maths shines, English kept steady, Science rising');
+assert.ok(!r.shine.concat(r.rise, r.steady).some(x => x.subject === 'Art'), 'Art (71, no class avg, flat) is not forced into a group'); ok('a middle subject stays unlisted');
+const f = strengthsFloor([row('Maths', [90, 82, 70]), row('English', [50, 45, 38])], 35);
+assert.equal(f.shine[0].kind, 'shine_falling'); assert.equal(f.steady[0].kind, 'steady_falling'); ok('falling strength and falling weak spot are told apart');
+assert.equal(strengthsFloor([row('Maths', [80, 90])], 35).enough, false); assert.equal(strengthsFloor([row('Maths', [80, 90])], 35).reason, 'tests'); ok('one subject is not enough');
+assert.equal(strengthsFloor([row('Maths', [80]), row('English', [70])], 35).enough, false); ok('one test per subject is not enough');
+assert.equal(strengthsFloor([], 35).reason, 'subjects'); ok('no data');
+const g = strengthsFloor([row('A', [64, 66], 58), row('B', [60, 61], 62)], 35);
+assert.deepEqual(g.rise.map(x => x.subject), ['A']); assert.equal(g.rise[0].kind, 'rise_above'); assert.equal(g.shine.length + g.steady.length, 0); ok('above class but not strong: ready to rise');
+const h = strengthsFloor([row('Maths', [100, 100]), row('Hindi', [100, 100])], 35);
+assert.equal(h.shine.length, 2); assert.equal(h.steady.length, 0); ok('a strong all-rounder can have everything in Shines');
+console.log(`ALL PASS (${n})`);

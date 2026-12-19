@@ -1,0 +1,5479 @@
+{
+ "schemaVersion": 1,
+ "note": "Typical rules only. Eligibility, cut-offs, fees and dates change every year: confirm on the official site shown for each course.",
+ "courses": [
+  {
+   "id": "class-11-12-science-pcm-pcb",
+   "n": "Class 11-12 Science (PCM / PCB)",
+   "cat": "School",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Class 10 pass; school may set a minimum mark in Maths/Science",
+   "ex": [
+    "nios"
+   ],
+   "a": "plus two intermediate science",
+   "fld": "school",
+   "lvl": "school",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "class-11-12-commerce",
+   "n": "Class 11-12 Commerce",
+   "cat": "School",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Class 10 pass",
+   "ex": [
+    "nios"
+   ],
+   "a": "plus two intermediate commerce",
+   "fld": "school",
+   "lvl": "school",
+   "stg": [
+    "after10"
+   ]
+  },
+  {
+   "id": "class-11-12-arts-humanities",
+   "n": "Class 11-12 Arts / Humanities",
+   "cat": "School",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Class 10 pass",
+   "ex": [
+    "nios"
+   ],
+   "a": "plus two intermediate arts",
+   "fld": "school",
+   "lvl": "school",
+   "stg": [
+    "after10"
+   ]
+  },
+  {
+   "id": "diploma-in-engineering-polytechnic",
+   "n": "Diploma in Engineering (Polytechnic)",
+   "cat": "Diploma",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "3 years",
+   "el": "Class 10 pass, usually with Maths and Science; state polytechnic entrance or merit",
+   "ex": [
+    "aicte",
+    "jeecup"
+   ],
+   "a": "polytechnic diploma civil mechanical electrical computer",
+   "fld": "eng",
+   "lvl": "diploma",
+   "stg": [
+    "after10"
+   ]
+  },
+  {
+   "id": "iti-trades-electrician-fitter-welder-mechanic-co",
+   "n": "ITI trades (Electrician, Fitter, Welder, Mechanic, COPA)",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "1-2 years",
+   "el": "Class 8 or 10 pass depending on trade",
+   "ex": [
+    "dgt"
+   ],
+   "a": "industrial training institute trade ncvt",
+   "fld": "trade",
+   "lvl": "iti",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "apprenticeship-training",
+   "n": "Apprenticeship training",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "1-3 years",
+   "el": "Varies by trade; ITI or school pass",
+   "ex": [
+    "dgt"
+   ],
+   "a": "apprentice stipend on the job",
+   "fld": "trade",
+   "lvl": "apprenticeship",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "skill-india-pmkvy-short-term-courses",
+   "n": "Skill India / PMKVY short-term courses",
+   "cat": "Skills",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "Weeks to months",
+   "el": "Often Class 8-10 pass; varies",
+   "ex": [
+    "nsdc",
+    "skillindia"
+   ],
+   "a": "pmkvy skill certificate",
+   "fld": "trade",
+   "lvl": "certificate",
+   "stg": [
+    "after10"
+   ]
+  },
+  {
+   "id": "open-schooling-class-10-12-nios",
+   "n": "Open schooling Class 10 / 12 (NIOS)",
+   "cat": "School",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "Flexible",
+   "el": "Age and subject rules on the NIOS site",
+   "ex": [
+    "nios"
+   ],
+   "a": "open school",
+   "fld": "school",
+   "lvl": "school",
+   "stg": [
+    "after10"
+   ]
+  },
+  {
+   "id": "diploma-in-hotel-management-catering",
+   "n": "Diploma in Hotel Management / Catering",
+   "cat": "Hospitality",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "non-general",
+   "dur": "1-3 years",
+   "el": "Class 10 or 12 pass; varies",
+   "ex": [
+    "nchm"
+   ],
+   "a": "catering food production front office",
+   "fld": "hosp",
+   "lvl": "diploma",
+   "stg": [
+    "after10"
+   ]
+  },
+  {
+   "id": "diploma-in-fashion-interior-design",
+   "n": "Diploma in Fashion / Interior Design",
+   "cat": "Design",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "non-general",
+   "dur": "1-3 years",
+   "el": "Class 10 or 12 pass; institute test or portfolio",
+   "ex": [],
+   "a": "fashion interior design",
+   "fld": "beauty",
+   "lvl": "diploma",
+   "stg": [
+    "after10"
+   ]
+  },
+  {
+   "id": "diploma-in-agriculture-horticulture",
+   "n": "Diploma in Agriculture / Horticulture",
+   "cat": "Agriculture",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "non-general",
+   "dur": "2-3 years",
+   "el": "Class 10 pass; state agriculture university rules",
+   "ex": [
+    "icar"
+   ],
+   "a": "farming horticulture",
+   "fld": "agri",
+   "lvl": "diploma",
+   "stg": [
+    "after10"
+   ]
+  },
+  {
+   "id": "agniveer-army-gd-tradesman-after-10th",
+   "n": "Agniveer (Army GD / Tradesman) after 10th",
+   "cat": "Defence",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "non-general",
+   "dur": "Service entry",
+   "el": "Age, medical and physical standards; Class 10 for some posts",
+   "ex": [
+    "army"
+   ],
+   "a": "army agnipath soldier",
+   "fld": "avdef",
+   "lvl": "job",
+   "stg": [
+    "after10"
+   ],
+   "sec": "govt"
+  },
+  {
+   "id": "railway-group-d-ssc-mts-government-jobs",
+   "n": "Railway Group D / SSC MTS (government jobs)",
+   "cat": "Government jobs",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "Job",
+   "el": "Class 10 pass or ITI; age limits",
+   "ex": [],
+   "a": "railway ssc mts group d",
+   "fld": "govt",
+   "lvl": "job",
+   "stg": [
+    "after10"
+   ],
+   "sec": "govt"
+  },
+  {
+   "id": "b-tech-be-engineering",
+   "n": "B.Tech / BE Engineering",
+   "cat": "Engineering",
+   "st": [
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "4 years",
+   "el": "Class 12 with Physics, Chemistry, Maths; entrance score",
+   "ex": [
+    "nta",
+    "jee-adv",
+    "josaa",
+    "kcet",
+    "mhtcet",
+    "tnea",
+    "apeapcet",
+    "tseapcet",
+    "keam",
+    "wbjee",
+    "ojee",
+    "acpc",
+    "bceceb",
+    "uptac",
+    "jkbopee",
+    "jceceb"
+   ],
+   "a": "engineering computer science electronics mechanical civil electrical ai data science",
+   "fld": "eng",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "b-arch-architecture",
+   "n": "B.Arch (Architecture)",
+   "cat": "Architecture",
+   "st": [
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "5 years",
+   "el": "Class 12 with Maths; NATA or JEE Main Paper 2",
+   "ex": [
+    "nata",
+    "nta"
+   ],
+   "a": "architect",
+   "fld": "eng",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "b-sc-physics-chemistry-maths-statistics-cs",
+   "n": "B.Sc (Physics, Chemistry, Maths, Statistics, CS)",
+   "cat": "Science",
+   "st": [
+    "pcm",
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3 years",
+   "el": "Class 12 with relevant subjects",
+   "ex": [
+    "nta"
+   ],
+   "a": "bsc pure science",
+   "fld": "sci",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "bca-computer-applications",
+   "n": "BCA (Computer Applications)",
+   "cat": "Computing",
+   "st": [
+    "pcm",
+    "commerce",
+    "arts"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3 years",
+   "el": "Class 12 pass; Maths needed by some universities",
+   "ex": [
+    "nta"
+   ],
+   "a": "computer applications software",
+   "fld": "it",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "b-sc-data-science-ai",
+   "n": "B.Sc Data Science / AI",
+   "cat": "Computing",
+   "st": [
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3-4 years",
+   "el": "Class 12 with Maths; university test or CUET",
+   "ex": [
+    "nta"
+   ],
+   "a": "machine learning analytics",
+   "fld": "it",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "nda-army-navy-air-force-officer",
+   "n": "NDA (Army / Navy / Air Force officer)",
+   "cat": "Defence",
+   "st": [
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "Service entry",
+   "el": "Unmarried; age and physical standards; Class 12 (PCM for Navy/Air Force)",
+   "ex": [
+    "upsc",
+    "army",
+    "navy",
+    "iaf"
+   ],
+   "a": "national defence academy",
+   "fld": "avdef",
+   "lvl": "job",
+   "stg": [
+    "after12"
+   ],
+   "sec": "govt"
+  },
+  {
+   "id": "navy-10-2-b-tech-entry",
+   "n": "Navy 10+2 B.Tech Entry",
+   "cat": "Defence",
+   "st": [
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "4 years + service",
+   "el": "Class 12 PCM with minimum marks; JEE Main rank",
+   "ex": [
+    "navy",
+    "nta"
+   ],
+   "a": "naval officer",
+   "fld": "avdef",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "govt"
+  },
+  {
+   "id": "b-sc-nautical-science-b-tech-marine-engineering",
+   "n": "B.Sc Nautical Science / B.Tech Marine Engineering",
+   "cat": "Maritime",
+   "st": [
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "3-4 years",
+   "el": "Class 12 PCM; medical fitness; IMU-CET or institute test",
+   "ex": [
+    "imu",
+    "dgshipping"
+   ],
+   "a": "merchant navy deck officer marine engineer ship",
+   "fld": "avdef",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "commercial-pilot-licence-cpl",
+   "n": "Commercial Pilot Licence (CPL)",
+   "cat": "Aviation",
+   "st": [
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "18-24 months",
+   "el": "Class 12 with Physics and Maths; DGCA medical; training is costly",
+   "ex": [
+    "dgca"
+   ],
+   "a": "pilot airline flying",
+   "fld": "avdef",
+   "lvl": "certificate",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "aircraft-maintenance-engineering-ame",
+   "n": "Aircraft Maintenance Engineering (AME)",
+   "cat": "Aviation",
+   "st": [
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "2-4 years",
+   "el": "Class 12 PCM; DGCA-approved institute",
+   "ex": [
+    "dgca"
+   ],
+   "a": "aircraft engineer licence",
+   "fld": "avdef",
+   "lvl": "diploma",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "b-sc-aviation-airport-management",
+   "n": "B.Sc Aviation / Airport Management",
+   "cat": "Aviation",
+   "st": [
+    "any"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "3 years",
+   "el": "Class 12 pass; institute rules",
+   "ex": [
+    "dgca"
+   ],
+   "a": "airport ground staff cabin crew",
+   "fld": "avdef",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "mining-petroleum-geology-engineering",
+   "n": "Mining / Petroleum / Geology Engineering",
+   "cat": "Engineering",
+   "st": [
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "4 years",
+   "el": "Class 12 PCM; engineering entrance",
+   "ex": [
+    "nta",
+    "josaa"
+   ],
+   "a": "mining petroleum geology",
+   "fld": "eng",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "b-des-design",
+   "n": "B.Des (Design)",
+   "cat": "Design",
+   "st": [
+    "any"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "4 years",
+   "el": "Class 12 any stream; UCEED / NID DAT / NIFT test",
+   "ex": [
+    "uceed",
+    "nid",
+    "nift"
+   ],
+   "a": "product graphic ux industrial design",
+   "fld": "design",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "drone-pilot-remote-pilot-certificate",
+   "n": "Drone pilot / Remote Pilot Certificate",
+   "cat": "Aviation",
+   "st": [
+    "any"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "Short course",
+   "el": "Age 18+; Class 10 minimum; DGCA-approved training",
+   "ex": [
+    "dgca"
+   ],
+   "a": "drone uav",
+   "fld": "avdef",
+   "lvl": "certificate",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "mbbs-medicine",
+   "n": "MBBS (Medicine)",
+   "cat": "Medicine",
+   "st": [
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "5.5 years",
+   "el": "Class 12 PCB with minimum marks; NEET-UG",
+   "ex": [
+    "nta",
+    "mcc",
+    "aiims"
+   ],
+   "a": "doctor mbbs neet",
+   "fld": "med",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "bds-dentistry",
+   "n": "BDS (Dentistry)",
+   "cat": "Medicine",
+   "st": [
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "5 years",
+   "el": "Class 12 PCB; NEET-UG",
+   "ex": [
+    "nta",
+    "mcc"
+   ],
+   "a": "dental",
+   "fld": "med",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "bams-bhms-bums-ayush",
+   "n": "BAMS / BHMS / BUMS (AYUSH)",
+   "cat": "Medicine",
+   "st": [
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "5.5 years",
+   "el": "Class 12 PCB; NEET-UG",
+   "ex": [
+    "nta",
+    "mcc"
+   ],
+   "a": "ayurveda homoeopathy unani",
+   "fld": "med",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "bnys-naturopathy-and-yogic-sciences",
+   "n": "BNYS (Naturopathy and Yogic Sciences)",
+   "cat": "Medicine",
+   "st": [
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "5.5 years",
+   "el": "Class 12 PCB; NEET-UG",
+   "ex": [
+    "nta",
+    "mcc"
+   ],
+   "a": "naturopathy yoga",
+   "fld": "med",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "bvsc-ah-veterinary",
+   "n": "BVSc & AH (Veterinary)",
+   "cat": "Veterinary",
+   "st": [
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "5.5 years",
+   "el": "Class 12 PCB; NEET-UG",
+   "ex": [
+    "nta",
+    "mcc"
+   ],
+   "a": "vet animal doctor",
+   "fld": "agri",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "b-sc-nursing",
+   "n": "B.Sc Nursing",
+   "cat": "Nursing",
+   "st": [
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "4 years",
+   "el": "Class 12 PCB; state/university entrance or merit",
+   "ex": [
+    "nta"
+   ],
+   "a": "nurse nursing",
+   "fld": "med",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "d-pharm-b-pharm-pharmacy",
+   "n": "D.Pharm / B.Pharm (Pharmacy)",
+   "cat": "Pharmacy",
+   "st": [
+    "pcb",
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "2 / 4 years",
+   "el": "Class 12 PCB or PCM; state CET or merit",
+   "ex": [
+    "kcet",
+    "mhtcet",
+    "apeapcet",
+    "tseapcet",
+    "keam"
+   ],
+   "a": "pharmacist",
+   "fld": "med",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "bpt-physiotherapy",
+   "n": "BPT (Physiotherapy)",
+   "cat": "Allied health",
+   "st": [
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "4.5 years",
+   "el": "Class 12 PCB; state/university entrance",
+   "ex": [
+    "nta"
+   ],
+   "a": "physio",
+   "fld": "med",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "bmlt-medical-lab-technology-radiology-ot",
+   "n": "BMLT (Medical Lab Technology) / Radiology / OT",
+   "cat": "Allied health",
+   "st": [
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3-4 years",
+   "el": "Class 12 PCB",
+   "ex": [
+    "nta"
+   ],
+   "a": "lab technician radiology operation theatre",
+   "fld": "med",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "b-optom-optometry",
+   "n": "B.Optom (Optometry)",
+   "cat": "Allied health",
+   "st": [
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "4 years",
+   "el": "Class 12 PCB",
+   "ex": [],
+   "a": "optometrist eye",
+   "fld": "med",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "perfusion-dialysis-emergency-medical-technology",
+   "n": "Perfusion / Dialysis / Emergency Medical Technology",
+   "cat": "Allied health",
+   "st": [
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "3-4 years",
+   "el": "Class 12 PCB",
+   "ex": [],
+   "a": "emt paramedic dialysis perfusion",
+   "fld": "med",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "b-sc-agriculture-horticulture-forestry",
+   "n": "B.Sc Agriculture / Horticulture / Forestry",
+   "cat": "Agriculture",
+   "st": [
+    "pcb",
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "4 years",
+   "el": "Class 12 PCB or PCM; ICAR counselling via CUET-UG",
+   "ex": [
+    "icar",
+    "nta"
+   ],
+   "a": "farming forestry",
+   "fld": "agri",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "b-sc-fisheries-dairy-food-technology",
+   "n": "B.Sc Fisheries / Dairy / Food Technology",
+   "cat": "Agriculture",
+   "st": [
+    "pcb",
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "4 years",
+   "el": "Class 12 PCB or PCM; ICAR / state agriculture university",
+   "ex": [
+    "icar",
+    "nta"
+   ],
+   "a": "fisheries dairy food technology",
+   "fld": "agri",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "b-sc-biotechnology-life-sciences-microbiology",
+   "n": "B.Sc Biotechnology / Life Sciences / Microbiology",
+   "cat": "Science",
+   "st": [
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3 years",
+   "el": "Class 12 PCB",
+   "ex": [
+    "nta"
+   ],
+   "a": "biotech micro biology",
+   "fld": "sci",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "b-sc-forensic-science",
+   "n": "B.Sc Forensic Science",
+   "cat": "Science",
+   "st": [
+    "pcb",
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "3 years",
+   "el": "Class 12 science; university entrance",
+   "ex": [
+    "nta"
+   ],
+   "a": "forensic crime lab",
+   "fld": "sci",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "b-sc-psychology",
+   "n": "B.Sc Psychology",
+   "cat": "Science",
+   "st": [
+    "any"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3 years",
+   "el": "Class 12 pass; science preferred by some",
+   "ex": [
+    "nta"
+   ],
+   "a": "psychology counselling",
+   "fld": "sci",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "b-sc-sports-science-b-p-ed-physical-education",
+   "n": "B.Sc Sports Science / B.P.Ed (Physical Education)",
+   "cat": "Sports",
+   "st": [
+    "any"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "3-4 years",
+   "el": "Class 12 pass; physical fitness test",
+   "ex": [
+    "nis"
+   ],
+   "a": "sports coach physical education",
+   "fld": "sport",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "yoga-naturopathy-certificate-and-degree",
+   "n": "Yoga / Naturopathy certificate and degree",
+   "cat": "Wellness",
+   "st": [
+    "any"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "1-4 years",
+   "el": "Class 12 pass for degree; varies",
+   "ex": [],
+   "a": "yoga therapy",
+   "fld": "sport",
+   "lvl": "certificate",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "b-com",
+   "n": "B.Com",
+   "cat": "Commerce",
+   "st": [
+    "commerce"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3 years",
+   "el": "Class 12 pass; Commerce preferred; CUET-UG for central universities",
+   "ex": [
+    "nta"
+   ],
+   "a": "accounting taxation",
+   "fld": "com",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "bba-bms-management",
+   "n": "BBA / BMS (Management)",
+   "cat": "Management",
+   "st": [
+    "commerce",
+    "arts",
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3 years",
+   "el": "Class 12 pass; CUET, IPMAT or institute test",
+   "ex": [
+    "nta",
+    "ipmat"
+   ],
+   "a": "business management",
+   "fld": "com",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "chartered-accountancy-ca",
+   "n": "Chartered Accountancy (CA)",
+   "cat": "Professional",
+   "st": [
+    "commerce"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "4.5-5 years",
+   "el": "Class 12 pass; ICAI Foundation, Intermediate, Articleship, Final",
+   "ex": [
+    "icai"
+   ],
+   "a": "ca auditor tax",
+   "fld": "com",
+   "lvl": "prof",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "company-secretary-cs",
+   "n": "Company Secretary (CS)",
+   "cat": "Professional",
+   "st": [
+    "commerce"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3-4 years",
+   "el": "Class 12 pass; ICSI Foundation",
+   "ex": [
+    "icsi"
+   ],
+   "a": "cs compliance",
+   "fld": "com",
+   "lvl": "prof",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "cost-and-management-accountancy-cma",
+   "n": "Cost and Management Accountancy (CMA)",
+   "cat": "Professional",
+   "st": [
+    "commerce"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3-4 years",
+   "el": "Class 12 pass; ICMAI Foundation",
+   "ex": [
+    "icmai"
+   ],
+   "a": "cma costing",
+   "fld": "com",
+   "lvl": "prof",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "economics-ba-b-sc",
+   "n": "Economics (BA / B.Sc)",
+   "cat": "Commerce",
+   "st": [
+    "commerce",
+    "arts",
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3 years",
+   "el": "Class 12 pass; Maths preferred; CUET-UG",
+   "ex": [
+    "nta"
+   ],
+   "a": "economics policy",
+   "fld": "arts",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "actuarial-science",
+   "n": "Actuarial Science",
+   "cat": "Professional",
+   "st": [
+    "commerce",
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "3-5 years",
+   "el": "Class 12 with Maths; ACET entrance",
+   "ex": [
+    "iai"
+   ],
+   "a": "actuary insurance risk",
+   "fld": "com",
+   "lvl": "prof",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "bba-llb-b-com-llb-law-with-business",
+   "n": "BBA LLB / B.Com LLB (Law with business)",
+   "cat": "Law",
+   "st": [
+    "commerce"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "5 years",
+   "el": "Class 12 pass; CLAT / AILET / LSAT-India",
+   "ex": [
+    "clat",
+    "ailet"
+   ],
+   "a": "corporate law",
+   "fld": "law",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "banking-insurance-and-finance-bbi-bfm",
+   "n": "Banking, Insurance and Finance (BBI / BFM)",
+   "cat": "Commerce",
+   "st": [
+    "commerce"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "3 years",
+   "el": "Class 12 pass; university entrance or merit",
+   "ex": [],
+   "a": "bank insurance finance",
+   "fld": "com",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "digital-marketing-business-analytics-certificate",
+   "n": "Digital Marketing / Business Analytics certificates",
+   "cat": "Skills",
+   "st": [
+    "any"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "Months",
+   "el": "Open; check recognition and placement claims",
+   "ex": [
+    "nsdc"
+   ],
+   "a": "digital marketing analytics",
+   "fld": "com",
+   "lvl": "certificate",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "bba-aviation-logistics-supply-chain",
+   "n": "BBA Aviation / Logistics / Supply Chain",
+   "cat": "Management",
+   "st": [
+    "any"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "3 years",
+   "el": "Class 12 pass",
+   "ex": [],
+   "a": "logistics supply chain shipping",
+   "fld": "com",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "tourism-and-travel-management",
+   "n": "Tourism and Travel Management",
+   "cat": "Hospitality",
+   "st": [
+    "any"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "3 years",
+   "el": "Class 12 pass",
+   "ex": [],
+   "a": "travel tourism",
+   "fld": "hosp",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "ba-history-political-science-sociology-geography",
+   "n": "BA (History, Political Science, Sociology, Geography, Languages)",
+   "cat": "Arts",
+   "st": [
+    "arts"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3 years",
+   "el": "Class 12 pass; CUET-UG for central universities",
+   "ex": [
+    "nta"
+   ],
+   "a": "ba humanities",
+   "fld": "arts",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "ba-llb-law-5-year-integrated",
+   "n": "BA LLB (Law, 5-year integrated)",
+   "cat": "Law",
+   "st": [
+    "arts",
+    "commerce",
+    "pcm",
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "5 years",
+   "el": "Class 12 pass; CLAT / AILET / LSAT-India",
+   "ex": [
+    "clat",
+    "ailet"
+   ],
+   "a": "lawyer judiciary",
+   "fld": "law",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "journalism-and-mass-communication-bjmc",
+   "n": "Journalism and Mass Communication (BJMC)",
+   "cat": "Media",
+   "st": [
+    "any"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3 years",
+   "el": "Class 12 pass; CUET-UG or institute test",
+   "ex": [
+    "nta"
+   ],
+   "a": "journalism media",
+   "fld": "design",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "film-television-and-animation-vfx-game-design",
+   "n": "Film, Television and Animation (VFX, Game design)",
+   "cat": "Media",
+   "st": [
+    "any"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "1-4 years",
+   "el": "Class 12 pass for degree; institute portfolio or test",
+   "ex": [
+    "ftii",
+    "srfti"
+   ],
+   "a": "animation vfx film game design photography",
+   "fld": "design",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "bfa-fine-arts-photography",
+   "n": "BFA (Fine Arts) / Photography",
+   "cat": "Arts",
+   "st": [
+    "any"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "3-4 years",
+   "el": "Class 12 pass; drawing or portfolio test",
+   "ex": [],
+   "a": "painting sculpture photography",
+   "fld": "arts",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "performing-arts-music-dance-theatre",
+   "n": "Performing Arts (Music, Dance, Theatre)",
+   "cat": "Arts",
+   "st": [
+    "any"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "3-5 years",
+   "el": "Class 12 pass; audition",
+   "ex": [
+    "nsd"
+   ],
+   "a": "music dance theatre drama",
+   "fld": "arts",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "hotel-management-bhm",
+   "n": "Hotel Management (BHM)",
+   "cat": "Hospitality",
+   "st": [
+    "any"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "3-4 years",
+   "el": "Class 12 pass; NCHM JEE",
+   "ex": [
+    "nchm",
+    "nta"
+   ],
+   "a": "hotel chef hospitality",
+   "fld": "hosp",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "culinary-arts-bakery-and-confectionery",
+   "n": "Culinary Arts / Bakery and Confectionery",
+   "cat": "Hospitality",
+   "st": [
+    "any"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "1-3 years",
+   "el": "Class 10-12 pass; varies",
+   "ex": [
+    "nchm"
+   ],
+   "a": "chef cooking baking",
+   "fld": "hosp",
+   "lvl": "diploma",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "integrated-b-ed-4-year",
+   "n": "Integrated B.Ed (4-year)",
+   "cat": "Education",
+   "st": [
+    "any"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "4 years",
+   "el": "Class 12 pass; NCET",
+   "ex": [
+    "nta"
+   ],
+   "a": "teacher teaching",
+   "fld": "edu",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "social-work-bsw-rural-management",
+   "n": "Social Work (BSW) / Rural Management",
+   "cat": "Social sector",
+   "st": [
+    "arts"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "3 years",
+   "el": "Class 12 pass",
+   "ex": [],
+   "a": "ngo community rural",
+   "fld": "arts",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "library-and-information-science",
+   "n": "Library and Information Science",
+   "cat": "Arts",
+   "st": [
+    "arts"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "1-3 years",
+   "el": "Graduate for B.Lib in most places",
+   "ex": [],
+   "a": "librarian",
+   "fld": "arts",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "fashion-technology-textile-leather-footwear-desi",
+   "n": "Fashion Technology / Textile / Leather / Footwear design",
+   "cat": "Design",
+   "st": [
+    "any"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "3-4 years",
+   "el": "Class 12 pass; NIFT / FDDI style tests",
+   "ex": [
+    "nift"
+   ],
+   "a": "fashion textile leather footwear jewellery",
+   "fld": "beauty",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "interior-design-jewellery-design",
+   "n": "Interior Design / Jewellery design",
+   "cat": "Design",
+   "st": [
+    "any"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "1-4 years",
+   "el": "Class 12 pass; portfolio test",
+   "ex": [
+    "nid"
+   ],
+   "a": "interior jewellery",
+   "fld": "design",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "cyber-security-ethical-hacking-courses",
+   "n": "Cyber Security / Ethical Hacking courses",
+   "cat": "Computing",
+   "st": [
+    "any"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "Months to 4 years",
+   "el": "Varies; computing background helps",
+   "ex": [
+    "nsdc"
+   ],
+   "a": "cyber security hacking",
+   "fld": "it",
+   "lvl": "certificate",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "disaster-management-environmental-science",
+   "n": "Disaster Management / Environmental Science",
+   "cat": "Science",
+   "st": [
+    "any"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "1-3 years",
+   "el": "Class 12 or graduation; varies",
+   "ex": [],
+   "a": "environment disaster",
+   "fld": "sci",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "mountaineering-and-adventure-sports-courses",
+   "n": "Mountaineering and Adventure sports courses",
+   "cat": "Sports",
+   "st": [
+    "any"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "Weeks",
+   "el": "Age and fitness standards; basic course first",
+   "ex": [],
+   "a": "mountaineering adventure trekking",
+   "fld": "sport",
+   "lvl": "certificate",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "sanskrit-vedic-and-indian-knowledge-systems",
+   "n": "Sanskrit, Vedic and Indian Knowledge Systems",
+   "cat": "Arts",
+   "st": [
+    "arts"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "3 years",
+   "el": "Class 12 pass; university rules",
+   "ex": [
+    "ugc"
+   ],
+   "a": "sanskrit veda indology",
+   "fld": "arts",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ]
+  },
+  {
+   "id": "mba-pgdm",
+   "n": "MBA / PGDM",
+   "cat": "Management",
+   "st": [
+    "any"
+   ],
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Graduation; CAT / MAT / XAT / state tests",
+   "ex": [
+    "iim-cat"
+   ],
+   "a": "management cat",
+   "fld": "com",
+   "lvl": "pg",
+   "stg": [
+    "graduation"
+   ]
+  },
+  {
+   "id": "m-tech-via-gate",
+   "n": "M.Tech via GATE",
+   "cat": "Engineering",
+   "st": [
+    "pcm"
+   ],
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "B.Tech / BE; GATE score",
+   "ex": [],
+   "a": "gate mtech",
+   "fld": "eng",
+   "lvl": "pg",
+   "stg": [
+    "graduation"
+   ]
+  },
+  {
+   "id": "m-sc-m-a-m-com-cuet-pg",
+   "n": "M.Sc / M.A. / M.Com (CUET-PG)",
+   "cat": "University",
+   "st": [
+    "any"
+   ],
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Relevant bachelor's degree; CUET-PG",
+   "ex": [
+    "nta"
+   ],
+   "a": "master postgraduate",
+   "fld": "sci",
+   "lvl": "pg",
+   "stg": [
+    "graduation"
+   ]
+  },
+  {
+   "id": "upsc-civil-services",
+   "n": "UPSC Civil Services",
+   "cat": "Government jobs",
+   "st": [
+    "any"
+   ],
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "Exam route",
+   "el": "Any graduate; age and attempt limits",
+   "ex": [
+    "upsc"
+   ],
+   "a": "ias ips civil services",
+   "fld": "govt",
+   "lvl": "job",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "govt"
+  },
+  {
+   "id": "banking-ssc-and-railway-recruitment",
+   "n": "Banking, SSC and Railway recruitment",
+   "cat": "Government jobs",
+   "st": [
+    "any"
+   ],
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "Exam route",
+   "el": "Graduate for most posts; age limits",
+   "ex": [],
+   "a": "bank ssc railway ibps sbi",
+   "fld": "govt",
+   "lvl": "job",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "govt"
+  },
+  {
+   "id": "study-abroad",
+   "n": "Study abroad",
+   "cat": "Abroad",
+   "st": [
+    "any"
+   ],
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "Varies",
+   "el": "IELTS / TOEFL and GRE / GMAT for many courses; check costs and scholarships",
+   "ex": [],
+   "a": "abroad overseas",
+   "fld": "other",
+   "lvl": "pg",
+   "stg": [
+    "graduation"
+   ]
+  },
+  {
+   "id": "iti-electrician",
+   "n": "ITI: Electrician",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Class 10 pass with Science and Mathematics (or a vocational subject in the same sector)",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade electrician",
+   "fld": "trade",
+   "lvl": "iti",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-fitter",
+   "n": "ITI: Fitter",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Class 10 pass with Science and Mathematics (or a vocational subject in the same sector)",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade fitter",
+   "fld": "trade",
+   "lvl": "iti",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-turner",
+   "n": "ITI: Turner",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Class 10 pass with Science and Mathematics (or a vocational subject in the same sector)",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade turner",
+   "fld": "trade",
+   "lvl": "iti",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-machinist",
+   "n": "ITI: Machinist",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Class 10 pass with Science and Mathematics (or a vocational subject in the same sector)",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade machinist",
+   "fld": "trade",
+   "lvl": "iti",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-mechanic-motor-vehicle",
+   "n": "ITI: Mechanic Motor Vehicle",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Class 10 pass with Science and Mathematics (or a vocational subject in the same sector)",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade mechanic motor vehicle",
+   "fld": "trade",
+   "lvl": "iti",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-mechanic-diesel",
+   "n": "ITI: Mechanic Diesel",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "1 year",
+   "el": "Class 10 pass with Science and Mathematics (or a vocational subject in the same sector)",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade mechanic diesel",
+   "fld": "trade",
+   "lvl": "iti",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-refrigeration-and-air-conditioning-technician",
+   "n": "ITI: Refrigeration and Air Conditioning Technician",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Class 10 pass with Science and Mathematics (or a vocational subject in the same sector)",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade refrigeration and air conditioning technician",
+   "fld": "trade",
+   "lvl": "iti",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-wireman",
+   "n": "ITI: Wireman",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Class 8 pass",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade wireman",
+   "fld": "trade",
+   "lvl": "iti",
+   "stg": [
+    "after8",
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-electronics-mechanic",
+   "n": "ITI: Electronics Mechanic",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Class 10 pass with Science and Mathematics (or a vocational subject in the same sector)",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade electronics mechanic",
+   "fld": "trade",
+   "lvl": "iti",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-draughtsman-civil",
+   "n": "ITI: Draughtsman (Civil)",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Class 10 pass",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade draughtsman (civil)",
+   "fld": "trade",
+   "lvl": "iti",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-draughtsman-mechanical",
+   "n": "ITI: Draughtsman (Mechanical)",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Class 10 pass with Science and Mathematics (or a vocational subject in the same sector)",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade draughtsman (mechanical)",
+   "fld": "trade",
+   "lvl": "iti",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-computer-operator-and-programming-assistant-copa",
+   "n": "ITI: Computer Operator and Programming Assistant (COPA)",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "1 year",
+   "el": "Class 10 pass",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade computer operator and programming assistant (copa)",
+   "fld": "it",
+   "lvl": "iti",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-sewing-technology",
+   "n": "ITI: Sewing Technology",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "1 year",
+   "el": "Class 8 pass",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade sewing technology",
+   "fld": "beauty",
+   "lvl": "iti",
+   "stg": [
+    "after8",
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-mason-building-constructor",
+   "n": "ITI: Mason (Building Constructor)",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "1 year",
+   "el": "Class 8 pass",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade mason (building constructor)",
+   "fld": "trade",
+   "lvl": "iti",
+   "stg": [
+    "after8",
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-stenographer-and-secretarial-assistant-english",
+   "n": "ITI: Stenographer and Secretarial Assistant (English)",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "1 year",
+   "el": "Class 10 pass",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade stenographer and secretarial assistant (english)",
+   "fld": "com",
+   "lvl": "iti",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-dress-making",
+   "n": "ITI: Dress Making",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "1 year",
+   "el": "Class 8 pass",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade dress making",
+   "fld": "beauty",
+   "lvl": "iti",
+   "stg": [
+    "after8",
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-surface-ornamentation-techniques-embroidery",
+   "n": "ITI: Surface Ornamentation Techniques (Embroidery)",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "1 year",
+   "el": "Class 8 pass",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade surface ornamentation techniques (embroidery)",
+   "fld": "beauty",
+   "lvl": "iti",
+   "stg": [
+    "after8",
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-painter-general",
+   "n": "ITI: Painter (General)",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Class 8 pass",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade painter (general)",
+   "fld": "trade",
+   "lvl": "iti",
+   "stg": [
+    "after8",
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-instrument-mechanic",
+   "n": "ITI: Instrument Mechanic",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Class 10 pass with Science and Mathematics (or a vocational subject in the same sector)",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade instrument mechanic",
+   "fld": "trade",
+   "lvl": "iti",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-solar-technician-electrical",
+   "n": "ITI: Solar Technician (Electrical)",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "1 year",
+   "el": "Class 10 pass",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade solar technician (electrical)",
+   "fld": "trade",
+   "lvl": "iti",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-cosmetology",
+   "n": "ITI: Cosmetology",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "1 year",
+   "el": "Class 10 pass",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade cosmetology",
+   "fld": "beauty",
+   "lvl": "iti",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-welder",
+   "n": "ITI: Welder",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "1 year",
+   "el": "Class 8 pass",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade welder",
+   "fld": "trade",
+   "lvl": "iti",
+   "stg": [
+    "after8",
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-plumber",
+   "n": "ITI: Plumber",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "1 year",
+   "el": "Class 8 pass",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade plumber",
+   "fld": "trade",
+   "lvl": "iti",
+   "stg": [
+    "after8",
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-sheet-metal-worker",
+   "n": "ITI: Sheet Metal Worker",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "1 year",
+   "el": "Class 10 pass",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade sheet metal worker",
+   "fld": "trade",
+   "lvl": "iti",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-floriculture-and-landscaping",
+   "n": "ITI: Floriculture and Landscaping",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "1 year",
+   "el": "Class 10 pass",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade floriculture and landscaping",
+   "fld": "agri",
+   "lvl": "iti",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-horticulture",
+   "n": "ITI: Horticulture",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "1 year",
+   "el": "Class 10 pass",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade horticulture",
+   "fld": "agri",
+   "lvl": "iti",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-mechanic-agricultural-machinery",
+   "n": "ITI: Mechanic Agricultural Machinery",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Class 10 pass with Science and Mathematics",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade mechanic agricultural machinery",
+   "fld": "agri",
+   "lvl": "iti",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-additive-manufacturing-technician-3d-printing",
+   "n": "ITI: Additive Manufacturing Technician (3D Printing)",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "1 year",
+   "el": "Class 10 pass with Science and Mathematics (or a vocational subject in the same sector)",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade additive manufacturing technician (3d printing)",
+   "fld": "it",
+   "lvl": "iti",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-radiology-technician",
+   "n": "ITI: Radiology Technician",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Class 10 pass",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade radiology technician",
+   "fld": "med",
+   "lvl": "iti",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-geriatric-old-age-care",
+   "n": "ITI: Geriatric (Old Age) Care",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "1 year",
+   "el": "Class 10 pass",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade geriatric (old age) care",
+   "fld": "med",
+   "lvl": "iti",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-footwear-maker",
+   "n": "ITI: Footwear Maker",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "1 year",
+   "el": "Class 8 pass",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade footwear maker",
+   "fld": "beauty",
+   "lvl": "iti",
+   "stg": [
+    "after8",
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-fireman",
+   "n": "ITI: Fireman",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "6 months",
+   "el": "Class 10 pass",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade fireman",
+   "fld": "trade",
+   "lvl": "iti",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-driver-cum-mechanic-lmv",
+   "n": "ITI: Driver cum Mechanic (LMV)",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "6 months",
+   "el": "Class 8 pass",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade driver cum mechanic (lmv)",
+   "fld": "trade",
+   "lvl": "iti",
+   "stg": [
+    "after8",
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "iti-drone-pilot-junior",
+   "n": "ITI: Drone Pilot (Junior)",
+   "cat": "ITI",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "6 months",
+   "el": "Class 10 pass with Science and Mathematics (or a vocational subject in the same sector)",
+   "ex": [
+    "dgt"
+   ],
+   "a": "iti ncvt cts trade drone pilot (junior)",
+   "fld": "avdef",
+   "lvl": "iti",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "diploma-mechanical-engineering",
+   "n": "Diploma in Mechanical Engineering (Polytechnic)",
+   "cat": "Diploma",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "3 years",
+   "el": "Class 10 pass, usually with Maths and Science; state polytechnic entrance or merit. Lateral entry to the 2nd year is possible after ITI or Class 12 in many states",
+   "ex": [
+    "aicte",
+    "jeecup"
+   ],
+   "a": "polytechnic diploma mechanical",
+   "fld": "eng",
+   "lvl": "diploma",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "diploma-civil-engineering",
+   "n": "Diploma in Civil Engineering (Polytechnic)",
+   "cat": "Diploma",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "3 years",
+   "el": "Class 10 pass, usually with Maths and Science; state polytechnic entrance or merit. Lateral entry to the 2nd year is possible after ITI or Class 12 in many states",
+   "ex": [
+    "aicte",
+    "jeecup"
+   ],
+   "a": "polytechnic diploma civil",
+   "fld": "eng",
+   "lvl": "diploma",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "diploma-electrical-engineering",
+   "n": "Diploma in Electrical Engineering (Polytechnic)",
+   "cat": "Diploma",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "3 years",
+   "el": "Class 10 pass, usually with Maths and Science; state polytechnic entrance or merit. Lateral entry to the 2nd year is possible after ITI or Class 12 in many states",
+   "ex": [
+    "aicte",
+    "jeecup"
+   ],
+   "a": "polytechnic diploma electrical",
+   "fld": "eng",
+   "lvl": "diploma",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "diploma-electronics-and-communication-engineering",
+   "n": "Diploma in Electronics and Communication Engineering (Polytechnic)",
+   "cat": "Diploma",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "3 years",
+   "el": "Class 10 pass, usually with Maths and Science; state polytechnic entrance or merit. Lateral entry to the 2nd year is possible after ITI or Class 12 in many states",
+   "ex": [
+    "aicte",
+    "jeecup"
+   ],
+   "a": "polytechnic diploma electronics communication",
+   "fld": "eng",
+   "lvl": "diploma",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "diploma-computer-science-information-technology",
+   "n": "Diploma in Computer Science / Information Technology (Polytechnic)",
+   "cat": "Diploma",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "3 years",
+   "el": "Class 10 pass, usually with Maths and Science; state polytechnic entrance or merit. Lateral entry to the 2nd year is possible after ITI or Class 12 in many states",
+   "ex": [
+    "aicte",
+    "jeecup"
+   ],
+   "a": "polytechnic diploma computer science it software",
+   "fld": "eng",
+   "lvl": "diploma",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "diploma-automobile-engineering",
+   "n": "Diploma in Automobile Engineering (Polytechnic)",
+   "cat": "Diploma",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "3 years",
+   "el": "Class 10 pass, usually with Maths and Science; state polytechnic entrance or merit. Lateral entry to the 2nd year is possible after ITI or Class 12 in many states",
+   "ex": [
+    "aicte",
+    "jeecup"
+   ],
+   "a": "polytechnic diploma automobile",
+   "fld": "eng",
+   "lvl": "diploma",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "diploma-chemical-engineering",
+   "n": "Diploma in Chemical Engineering (Polytechnic)",
+   "cat": "Diploma",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "3 years",
+   "el": "Class 10 pass, usually with Maths and Science; state polytechnic entrance or merit. Lateral entry to the 2nd year is possible after ITI or Class 12 in many states",
+   "ex": [
+    "aicte",
+    "jeecup"
+   ],
+   "a": "polytechnic diploma chemical",
+   "fld": "eng",
+   "lvl": "diploma",
+   "stg": [
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "d-pharm-diploma-in-pharmacy",
+   "n": "D.Pharm (Diploma in Pharmacy)",
+   "cat": "Pharmacy",
+   "st": [
+    "pcb",
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Class 12 with Physics, Chemistry and Biology or Maths",
+   "ex": [],
+   "a": "d pharm pharmacist chemist",
+   "fld": "med",
+   "lvl": "diploma",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "btech-computer-science-and-engineering",
+   "n": "B.Tech / BE in Computer Science and Engineering",
+   "dur": "4 years",
+   "el": "Class 12 with Physics, Chemistry and Maths (PCM); minimum marks are set by the entrance exam and the institute",
+   "ex": [
+    "nta",
+    "jee-adv",
+    "josaa",
+    "kcet",
+    "mhtcet",
+    "tnea",
+    "apeapcet",
+    "tseapcet",
+    "keam",
+    "wbjee",
+    "ojee",
+    "acpc",
+    "bceceb",
+    "uptac",
+    "jkbopee",
+    "jceceb"
+   ],
+   "a": "computer science cse software programming",
+   "fld": "it",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "cat": "Engineering",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "sec": "both",
+   "st": [
+    "pcm"
+   ]
+  },
+  {
+   "id": "btech-information-technology",
+   "n": "B.Tech / BE in Information Technology",
+   "dur": "4 years",
+   "el": "Class 12 with Physics, Chemistry and Maths (PCM); minimum marks are set by the entrance exam and the institute",
+   "ex": [
+    "nta",
+    "jee-adv",
+    "josaa",
+    "kcet",
+    "mhtcet",
+    "tnea",
+    "apeapcet",
+    "tseapcet",
+    "keam",
+    "wbjee",
+    "ojee",
+    "acpc",
+    "bceceb",
+    "uptac",
+    "jkbopee",
+    "jceceb"
+   ],
+   "a": "it software networks",
+   "fld": "it",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "cat": "Engineering",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "sec": "both",
+   "st": [
+    "pcm"
+   ]
+  },
+  {
+   "id": "btech-artificial-intelligence-and-data-science",
+   "n": "B.Tech / BE in Artificial Intelligence and Data Science",
+   "dur": "4 years",
+   "el": "Class 12 with Physics, Chemistry and Maths (PCM); minimum marks are set by the entrance exam and the institute",
+   "ex": [
+    "nta",
+    "jee-adv",
+    "josaa",
+    "kcet",
+    "mhtcet",
+    "tnea",
+    "apeapcet",
+    "tseapcet",
+    "keam",
+    "wbjee",
+    "ojee",
+    "acpc",
+    "bceceb",
+    "uptac",
+    "jkbopee",
+    "jceceb"
+   ],
+   "a": "ai ml machine learning data science",
+   "fld": "it",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "cat": "Engineering",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "sec": "both",
+   "st": [
+    "pcm"
+   ]
+  },
+  {
+   "id": "btech-electronics-and-communication-engineering",
+   "n": "B.Tech / BE in Electronics and Communication Engineering",
+   "dur": "4 years",
+   "el": "Class 12 with Physics, Chemistry and Maths (PCM); minimum marks are set by the entrance exam and the institute",
+   "ex": [
+    "nta",
+    "jee-adv",
+    "josaa",
+    "kcet",
+    "mhtcet",
+    "tnea",
+    "apeapcet",
+    "tseapcet",
+    "keam",
+    "wbjee",
+    "ojee",
+    "acpc",
+    "bceceb",
+    "uptac",
+    "jkbopee",
+    "jceceb"
+   ],
+   "a": "ece electronics communication",
+   "fld": "eng",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "cat": "Engineering",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "sec": "both",
+   "st": [
+    "pcm"
+   ]
+  },
+  {
+   "id": "btech-electrical-engineering",
+   "n": "B.Tech / BE in Electrical Engineering",
+   "dur": "4 years",
+   "el": "Class 12 with Physics, Chemistry and Maths (PCM); minimum marks are set by the entrance exam and the institute",
+   "ex": [
+    "nta",
+    "jee-adv",
+    "josaa",
+    "kcet",
+    "mhtcet",
+    "tnea",
+    "apeapcet",
+    "tseapcet",
+    "keam",
+    "wbjee",
+    "ojee",
+    "acpc",
+    "bceceb",
+    "uptac",
+    "jkbopee",
+    "jceceb"
+   ],
+   "a": "eee electrical power",
+   "fld": "eng",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "cat": "Engineering",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "sec": "both",
+   "st": [
+    "pcm"
+   ]
+  },
+  {
+   "id": "btech-mechanical-engineering",
+   "n": "B.Tech / BE in Mechanical Engineering",
+   "dur": "4 years",
+   "el": "Class 12 with Physics, Chemistry and Maths (PCM); minimum marks are set by the entrance exam and the institute",
+   "ex": [
+    "nta",
+    "jee-adv",
+    "josaa",
+    "kcet",
+    "mhtcet",
+    "tnea",
+    "apeapcet",
+    "tseapcet",
+    "keam",
+    "wbjee",
+    "ojee",
+    "acpc",
+    "bceceb",
+    "uptac",
+    "jkbopee",
+    "jceceb"
+   ],
+   "a": "mechanical machines",
+   "fld": "eng",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "cat": "Engineering",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "sec": "both",
+   "st": [
+    "pcm"
+   ]
+  },
+  {
+   "id": "btech-civil-engineering",
+   "n": "B.Tech / BE in Civil Engineering",
+   "dur": "4 years",
+   "el": "Class 12 with Physics, Chemistry and Maths (PCM); minimum marks are set by the entrance exam and the institute",
+   "ex": [
+    "nta",
+    "jee-adv",
+    "josaa",
+    "kcet",
+    "mhtcet",
+    "tnea",
+    "apeapcet",
+    "tseapcet",
+    "keam",
+    "wbjee",
+    "ojee",
+    "acpc",
+    "bceceb",
+    "uptac",
+    "jkbopee",
+    "jceceb"
+   ],
+   "a": "civil construction structures",
+   "fld": "eng",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "cat": "Engineering",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "sec": "both",
+   "st": [
+    "pcm"
+   ]
+  },
+  {
+   "id": "btech-chemical-engineering",
+   "n": "B.Tech / BE in Chemical Engineering",
+   "dur": "4 years",
+   "el": "Class 12 with Physics, Chemistry and Maths (PCM); minimum marks are set by the entrance exam and the institute",
+   "ex": [
+    "nta",
+    "jee-adv",
+    "josaa",
+    "kcet",
+    "mhtcet",
+    "tnea",
+    "apeapcet",
+    "tseapcet",
+    "keam",
+    "wbjee",
+    "ojee",
+    "acpc",
+    "bceceb",
+    "uptac",
+    "jkbopee",
+    "jceceb"
+   ],
+   "a": "chemical process plant",
+   "fld": "eng",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "cat": "Engineering",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "sec": "both",
+   "st": [
+    "pcm"
+   ]
+  },
+  {
+   "id": "btech-aerospace-aeronautical-engineering",
+   "n": "B.Tech / BE in Aerospace / Aeronautical Engineering",
+   "dur": "4 years",
+   "el": "Class 12 with Physics, Chemistry and Maths (PCM); minimum marks are set by the entrance exam and the institute",
+   "ex": [
+    "nta",
+    "jee-adv",
+    "josaa",
+    "kcet",
+    "mhtcet",
+    "tnea",
+    "apeapcet",
+    "tseapcet",
+    "keam",
+    "wbjee",
+    "ojee",
+    "acpc",
+    "bceceb",
+    "uptac",
+    "jkbopee",
+    "jceceb"
+   ],
+   "a": "aerospace aeronautical aircraft rocket",
+   "fld": "avdef",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "cat": "Engineering",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "sec": "both",
+   "st": [
+    "pcm"
+   ]
+  },
+  {
+   "id": "btech-automobile-engineering",
+   "n": "B.Tech / BE in Automobile Engineering",
+   "dur": "4 years",
+   "el": "Class 12 with Physics, Chemistry and Maths (PCM); minimum marks are set by the entrance exam and the institute",
+   "ex": [
+    "nta",
+    "jee-adv",
+    "josaa",
+    "kcet",
+    "mhtcet",
+    "tnea",
+    "apeapcet",
+    "tseapcet",
+    "keam",
+    "wbjee",
+    "ojee",
+    "acpc",
+    "bceceb",
+    "uptac",
+    "jkbopee",
+    "jceceb"
+   ],
+   "a": "automobile vehicles ev",
+   "fld": "eng",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "cat": "Engineering",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "sec": "both",
+   "st": [
+    "pcm"
+   ]
+  },
+  {
+   "id": "btech-production-industrial-engineering",
+   "n": "B.Tech / BE in Production / Industrial Engineering",
+   "dur": "4 years",
+   "el": "Class 12 with Physics, Chemistry and Maths (PCM); minimum marks are set by the entrance exam and the institute",
+   "ex": [
+    "nta",
+    "jee-adv",
+    "josaa",
+    "kcet",
+    "mhtcet",
+    "tnea",
+    "apeapcet",
+    "tseapcet",
+    "keam",
+    "wbjee",
+    "ojee",
+    "acpc",
+    "bceceb",
+    "uptac",
+    "jkbopee",
+    "jceceb"
+   ],
+   "a": "production industrial manufacturing",
+   "fld": "eng",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "cat": "Engineering",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "sec": "both",
+   "st": [
+    "pcm"
+   ]
+  },
+  {
+   "id": "btech-instrumentation-and-control-engineering",
+   "n": "B.Tech / BE in Instrumentation and Control Engineering",
+   "dur": "4 years",
+   "el": "Class 12 with Physics, Chemistry and Maths (PCM); minimum marks are set by the entrance exam and the institute",
+   "ex": [
+    "nta",
+    "jee-adv",
+    "josaa",
+    "kcet",
+    "mhtcet",
+    "tnea",
+    "apeapcet",
+    "tseapcet",
+    "keam",
+    "wbjee",
+    "ojee",
+    "acpc",
+    "bceceb",
+    "uptac",
+    "jkbopee",
+    "jceceb"
+   ],
+   "a": "instrumentation control automation",
+   "fld": "eng",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "cat": "Engineering",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "sec": "both",
+   "st": [
+    "pcm"
+   ]
+  },
+  {
+   "id": "btech-metallurgical-and-materials-engineering",
+   "n": "B.Tech / BE in Metallurgical and Materials Engineering",
+   "dur": "4 years",
+   "el": "Class 12 with Physics, Chemistry and Maths (PCM); minimum marks are set by the entrance exam and the institute",
+   "ex": [
+    "nta",
+    "jee-adv",
+    "josaa",
+    "kcet",
+    "mhtcet",
+    "tnea",
+    "apeapcet",
+    "tseapcet",
+    "keam",
+    "wbjee",
+    "ojee",
+    "acpc",
+    "bceceb",
+    "uptac",
+    "jkbopee",
+    "jceceb"
+   ],
+   "a": "metallurgy materials",
+   "fld": "eng",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "cat": "Engineering",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "sec": "both",
+   "st": [
+    "pcm"
+   ]
+  },
+  {
+   "id": "btech-environmental-engineering",
+   "n": "B.Tech / BE in Environmental Engineering",
+   "dur": "4 years",
+   "el": "Class 12 with Physics, Chemistry and Maths (PCM); minimum marks are set by the entrance exam and the institute",
+   "ex": [
+    "nta",
+    "jee-adv",
+    "josaa",
+    "kcet",
+    "mhtcet",
+    "tnea",
+    "apeapcet",
+    "tseapcet",
+    "keam",
+    "wbjee",
+    "ojee",
+    "acpc",
+    "bceceb",
+    "uptac",
+    "jkbopee",
+    "jceceb"
+   ],
+   "a": "environment water waste",
+   "fld": "eng",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "cat": "Engineering",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "sec": "both",
+   "st": [
+    "pcm"
+   ]
+  },
+  {
+   "id": "btech-textile-engineering",
+   "n": "B.Tech / BE in Textile Engineering",
+   "dur": "4 years",
+   "el": "Class 12 with Physics, Chemistry and Maths (PCM); minimum marks are set by the entrance exam and the institute",
+   "ex": [
+    "nta",
+    "jee-adv",
+    "josaa",
+    "kcet",
+    "mhtcet",
+    "tnea",
+    "apeapcet",
+    "tseapcet",
+    "keam",
+    "wbjee",
+    "ojee",
+    "acpc",
+    "bceceb",
+    "uptac",
+    "jkbopee",
+    "jceceb"
+   ],
+   "a": "textile technology fabric",
+   "fld": "beauty",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "cat": "Engineering",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "sec": "both",
+   "st": [
+    "pcm"
+   ]
+  },
+  {
+   "id": "btech-biotechnology-engineering",
+   "n": "B.Tech in Biotechnology / Biomedical Engineering",
+   "dur": "4 years",
+   "el": "Class 12 with Physics, Chemistry and Maths or Biology (varies by institute)",
+   "ex": [
+    "nta",
+    "jee-adv",
+    "josaa",
+    "kcet",
+    "mhtcet",
+    "tnea",
+    "apeapcet",
+    "tseapcet",
+    "keam",
+    "wbjee",
+    "ojee",
+    "acpc",
+    "bceceb",
+    "uptac",
+    "jkbopee",
+    "jceceb"
+   ],
+   "a": "biotechnology biomedical bioengineering",
+   "fld": "eng",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "st": [
+    "pcm",
+    "pcb"
+   ],
+   "cat": "Engineering",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "sec": "both"
+  },
+  {
+   "id": "btech-food-technology",
+   "n": "B.Tech in Food Technology",
+   "dur": "4 years",
+   "el": "Class 12 with Physics, Chemistry and Maths or Biology (varies by institute)",
+   "ex": [
+    "nta",
+    "jee-adv",
+    "josaa",
+    "kcet",
+    "mhtcet",
+    "tnea",
+    "apeapcet",
+    "tseapcet",
+    "keam",
+    "wbjee",
+    "ojee",
+    "acpc",
+    "bceceb",
+    "uptac",
+    "jkbopee",
+    "jceceb"
+   ],
+   "a": "food processing technology",
+   "fld": "agri",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "st": [
+    "pcm",
+    "pcb"
+   ],
+   "cat": "Engineering",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "sec": "both"
+  },
+  {
+   "id": "btech-agricultural-engineering",
+   "n": "B.Tech in Agricultural Engineering",
+   "dur": "4 years",
+   "el": "Class 12 with Physics, Chemistry and Maths or Biology (varies by state agricultural university)",
+   "ex": [
+    "icar"
+   ],
+   "a": "agricultural engineering farm machinery irrigation",
+   "fld": "agri",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "st": [
+    "pcm",
+    "pcb"
+   ],
+   "cat": "Agriculture",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "sec": "both"
+  },
+  {
+   "id": "btech-dual-degree-integrated-btech-mtech",
+   "n": "Integrated / Dual Degree B.Tech + M.Tech",
+   "dur": "5 years",
+   "el": "Class 12 with Physics, Chemistry and Maths (PCM); minimum marks are set by the entrance exam and the institute; offered by the IITs and some other institutes",
+   "ex": [
+    "jee-adv",
+    "josaa"
+   ],
+   "a": "dual degree integrated iit",
+   "fld": "eng",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "cat": "Engineering",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "sec": "both",
+   "st": [
+    "pcm"
+   ]
+  },
+  {
+   "id": "btech-lateral-entry-after-diploma",
+   "n": "B.Tech / BE lateral entry (2nd year) after Diploma",
+   "dur": "3 years",
+   "el": "3-year diploma in engineering (some states also accept B.Sc with Maths); state lateral entry test or merit",
+   "ex": [
+    "aicte"
+   ],
+   "a": "lateral entry diploma to degree leet ecet",
+   "fld": "eng",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "st": "any",
+   "lv": [
+    "after12"
+   ],
+   "cat": "Engineering",
+   "tp": "general",
+   "sec": "both"
+  },
+  {
+   "id": "mca-master-of-computer-applications",
+   "n": "MCA (Master of Computer Applications)",
+   "cat": "Computing",
+   "dur": "2 years",
+   "el": "Bachelor's degree (BCA, B.Sc or other) with Maths at Class 12 or graduation level; entrance test varies by university",
+   "a": "mca software computer masters",
+   "fld": "it",
+   "lvl": "pg",
+   "stg": [
+    "graduation"
+   ],
+   "lv": [
+    "graduation"
+   ],
+   "st": "any",
+   "tp": "general",
+   "ex": [],
+   "sec": "both"
+  },
+  {
+   "id": "phd-engineering-and-technology",
+   "n": "PhD (Engineering and Technology)",
+   "dur": "3 to 5 years",
+   "el": "Master's degree (M.Tech, ME or M.Sc) with good marks; some institutes admit B.Tech holders with a GATE score; entrance test and interview",
+   "ex": [
+    "ugc"
+   ],
+   "a": "phd doctorate research scholar jrf gate",
+   "fld": "eng",
+   "lvl": "phd",
+   "stg": [
+    "postgrad"
+   ],
+   "lv": [
+    "graduation"
+   ],
+   "st": "any",
+   "cat": "University",
+   "tp": "general",
+   "sec": "both"
+  },
+  {
+   "id": "bams-ayurvedic-medicine-and-surgery",
+   "n": "BAMS (Ayurvedic Medicine and Surgery)",
+   "cat": "Medicine",
+   "st": [
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "5.5 years including 1 year internship",
+   "el": "Class 12 with Physics, Chemistry and Biology (PCB); NEET-UG qualified, then AYUSH admission counselling",
+   "ex": [
+    "nta",
+    "mcc"
+   ],
+   "a": "ayurveda bams vaidya",
+   "fld": "med",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "bhms-homoeopathic-medicine-and-surgery",
+   "n": "BHMS (Homoeopathic Medicine and Surgery)",
+   "cat": "Medicine",
+   "st": [
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "5.5 years including 1 year internship",
+   "el": "Class 12 with Physics, Chemistry and Biology (PCB); NEET-UG qualified, then AYUSH admission counselling",
+   "ex": [
+    "nta",
+    "mcc"
+   ],
+   "a": "homeopathy homoeopathy bhms",
+   "fld": "med",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "bums-unani-medicine-and-surgery",
+   "n": "BUMS (Unani Medicine and Surgery)",
+   "cat": "Medicine",
+   "st": [
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "5.5 years including 1 year internship",
+   "el": "Class 12 with Physics, Chemistry and Biology (PCB); NEET-UG qualified, then AYUSH admission counselling",
+   "ex": [
+    "nta",
+    "mcc"
+   ],
+   "a": "unani bums",
+   "fld": "med",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "bsms-siddha-medicine-and-surgery",
+   "n": "BSMS (Siddha Medicine and Surgery)",
+   "cat": "Medicine",
+   "st": [
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "5.5 years including 1 year internship",
+   "el": "Class 12 with Physics, Chemistry and Biology (PCB); NEET-UG qualified, then AYUSH admission counselling",
+   "ex": [
+    "nta",
+    "mcc"
+   ],
+   "a": "siddha bsms",
+   "fld": "med",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "b-pharm-bachelor-of-pharmacy",
+   "n": "B.Pharm (Bachelor of Pharmacy)",
+   "cat": "Pharmacy",
+   "st": [
+    "pcm",
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "4 years",
+   "el": "Class 12 with Physics, Chemistry and Maths or Biology; state entrance or merit",
+   "ex": [
+    "nta"
+   ],
+   "a": "pharmacy b pharm drug",
+   "fld": "med",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "pharm-d-doctor-of-pharmacy",
+   "n": "Pharm.D (Doctor of Pharmacy)",
+   "cat": "Pharmacy",
+   "st": [
+    "pcm",
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "6 years including 1 year internship",
+   "el": "Class 12 with Physics, Chemistry and Maths or Biology; state entrance or merit",
+   "ex": [],
+   "a": "pharm d clinical pharmacy",
+   "fld": "med",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "gnm-general-nursing-and-midwifery",
+   "n": "GNM (General Nursing and Midwifery)",
+   "cat": "Nursing",
+   "st": "any",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3.5 years including internship",
+   "el": "Class 12 pass; rules vary by state nursing council",
+   "ex": [],
+   "a": "nursing gnm nurse",
+   "fld": "med",
+   "lvl": "diploma",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "anm-auxiliary-nurse-midwife",
+   "n": "ANM (Auxiliary Nurse Midwife)",
+   "cat": "Nursing",
+   "st": "any",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Class 10 or 12 pass depending on the state nursing council",
+   "ex": [],
+   "a": "anm nurse midwife health worker",
+   "fld": "med",
+   "lvl": "diploma",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "post-basic-b-sc-nursing",
+   "n": "Post Basic B.Sc Nursing",
+   "cat": "Nursing",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "GNM diploma and registration with the state nursing council",
+   "ex": [],
+   "a": "post basic nursing",
+   "fld": "med",
+   "lvl": "ug",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "bot-occupational-therapy",
+   "n": "BOT (Occupational Therapy)",
+   "cat": "Allied health",
+   "st": [
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "4.5 years including 6 months internship",
+   "el": "Class 12 with Physics, Chemistry and Biology; state or university entrance",
+   "ex": [
+    "nta"
+   ],
+   "a": "occupational therapy bot",
+   "fld": "med",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "b-aslp-audiology-and-speech-language-pathology",
+   "n": "B.ASLP (Audiology and Speech-Language Pathology)",
+   "cat": "Allied health",
+   "st": [
+    "pcm",
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "4 years including internship",
+   "el": "Class 12 with Physics, Chemistry and Biology or Maths; university entrance",
+   "ex": [],
+   "a": "speech therapy audiology hearing",
+   "fld": "med",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "dmlt-diploma-in-medical-laboratory-technology",
+   "n": "DMLT (Diploma in Medical Laboratory Technology)",
+   "cat": "Allied health",
+   "st": [
+    "pcm",
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Class 12 with Science (Biology preferred); state or institute admission",
+   "ex": [],
+   "a": "dmlt lab technician pathology",
+   "fld": "med",
+   "lvl": "diploma",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "b-sc-medical-radiology-and-imaging-technology",
+   "n": "B.Sc Medical Radiology and Imaging Technology",
+   "cat": "Allied health",
+   "st": [
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3 to 4 years including internship",
+   "el": "Class 12 with Physics, Chemistry and Biology; university or state admission",
+   "ex": [],
+   "a": "xray ct mri radiology imaging",
+   "fld": "med",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "b-sc-operation-theatre-technology",
+   "n": "B.Sc Operation Theatre Technology",
+   "cat": "Allied health",
+   "st": [
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3 to 4 years including internship",
+   "el": "Class 12 with Physics, Chemistry and Biology; university or state admission",
+   "ex": [],
+   "a": "ot technician surgery",
+   "fld": "med",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "b-sc-dialysis-technology",
+   "n": "B.Sc Dialysis Technology",
+   "cat": "Allied health",
+   "st": [
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3 to 4 years including internship",
+   "el": "Class 12 with Physics, Chemistry and Biology; university or state admission",
+   "ex": [],
+   "a": "dialysis kidney technician",
+   "fld": "med",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "b-sc-anaesthesia-technology",
+   "n": "B.Sc Anaesthesia Technology",
+   "cat": "Allied health",
+   "st": [
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3 to 4 years including internship",
+   "el": "Class 12 with Physics, Chemistry and Biology; university or state admission",
+   "ex": [],
+   "a": "anesthesia anaesthesia technician",
+   "fld": "med",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "b-sc-cardiac-care-technology",
+   "n": "B.Sc Cardiac Care Technology",
+   "cat": "Allied health",
+   "st": [
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3 to 4 years including internship",
+   "el": "Class 12 with Physics, Chemistry and Biology; university or state admission",
+   "ex": [],
+   "a": "cardiac ecg cath lab technician",
+   "fld": "med",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "md-ms-postgraduate-medicine-and-surgery",
+   "n": "MD / MS (Postgraduate Medicine and Surgery)",
+   "cat": "Medicine",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "3 years",
+   "el": "MBBS with internship completed; NEET-PG",
+   "ex": [
+    "nmc",
+    "mcc"
+   ],
+   "a": "md ms specialist doctor surgeon",
+   "fld": "med",
+   "lvl": "pg",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "dnb-diplomate-of-national-board",
+   "n": "DNB (Diplomate of National Board)",
+   "cat": "Medicine",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "3 years",
+   "el": "MBBS with internship completed; NEET-PG",
+   "ex": [
+    "nmc"
+   ],
+   "a": "dnb nbems specialist",
+   "fld": "med",
+   "lvl": "pg",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "mds-master-of-dental-surgery",
+   "n": "MDS (Master of Dental Surgery)",
+   "cat": "Medicine",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "3 years",
+   "el": "BDS with internship completed; NEET-MDS",
+   "ex": [
+    "nmc"
+   ],
+   "a": "mds dental specialist",
+   "fld": "med",
+   "lvl": "pg",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "m-pharm-master-of-pharmacy",
+   "n": "M.Pharm (Master of Pharmacy)",
+   "cat": "Pharmacy",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "B.Pharm; GPAT or university entrance",
+   "ex": [],
+   "a": "m pharm gpat",
+   "fld": "med",
+   "lvl": "pg",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "m-sc-nursing",
+   "n": "M.Sc Nursing",
+   "cat": "Nursing",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "B.Sc Nursing with registration and work experience as per Indian Nursing Council norms; entrance test",
+   "ex": [],
+   "a": "m sc nursing",
+   "fld": "med",
+   "lvl": "pg",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "mpt-master-of-physiotherapy",
+   "n": "MPT (Master of Physiotherapy)",
+   "cat": "Allied health",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "BPT; university entrance",
+   "ex": [],
+   "a": "mpt physiotherapy masters",
+   "fld": "med",
+   "lvl": "pg",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "mph-master-of-public-health",
+   "n": "MPH (Master of Public Health)",
+   "cat": "Medicine",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Bachelor's degree in health, life sciences or related fields; university entrance",
+   "ex": [],
+   "a": "public health mph epidemiology",
+   "fld": "med",
+   "lvl": "pg",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "dm-mch-super-speciality",
+   "n": "DM / MCh (Super-speciality)",
+   "cat": "Medicine",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "3 years",
+   "el": "MD / MS or DNB in the related speciality; NEET-SS",
+   "ex": [
+    "nmc"
+   ],
+   "a": "dm mch super speciality cardiology neurology",
+   "fld": "med",
+   "lvl": "pg",
+   "stg": [
+    "postgrad"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "phd-medical-and-health-sciences",
+   "n": "PhD (Medical and Health Sciences)",
+   "cat": "University",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "3 to 5 years",
+   "el": "Master's degree (MD, MS, M.Sc, M.Pharm, MPH or similar); entrance test and interview",
+   "ex": [
+    "ugc"
+   ],
+   "a": "phd research medical health",
+   "fld": "med",
+   "lvl": "phd",
+   "stg": [
+    "postgrad"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "b-sc-hons-agriculture",
+   "n": "B.Sc (Hons) Agriculture",
+   "cat": "Agriculture",
+   "st": [
+    "pcb",
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "4 years",
+   "el": "Class 12 with Science (PCB or PCM, or Agriculture where offered); entrance as notified by the university or ICAR",
+   "ex": [
+    "icar",
+    "nta"
+   ],
+   "a": "agriculture agronomy farming kisan",
+   "fld": "agri",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "b-sc-hons-horticulture",
+   "n": "B.Sc (Hons) Horticulture",
+   "cat": "Agriculture",
+   "st": [
+    "pcb",
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "4 years",
+   "el": "Class 12 with Science (PCB or PCM, or Agriculture where offered); entrance as notified by the university or ICAR",
+   "ex": [
+    "icar",
+    "nta"
+   ],
+   "a": "horticulture fruits vegetables flowers",
+   "fld": "agri",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "b-sc-hons-forestry",
+   "n": "B.Sc (Hons) Forestry",
+   "cat": "Agriculture",
+   "st": [
+    "pcb",
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "4 years",
+   "el": "Class 12 with Science (PCB or PCM, or Agriculture where offered); entrance as notified by the university or ICAR",
+   "ex": [
+    "icar",
+    "nta"
+   ],
+   "a": "forestry forest wildlife",
+   "fld": "agri",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "b-sc-hons-community-science-home-science",
+   "n": "B.Sc (Hons) Community Science (Home Science)",
+   "cat": "Agriculture",
+   "st": [
+    "pcb",
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "4 years",
+   "el": "Class 12 with Science (PCB or PCM, or Agriculture where offered); entrance as notified by the university or ICAR",
+   "ex": [
+    "icar",
+    "nta"
+   ],
+   "a": "home science nutrition community science",
+   "fld": "agri",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "b-f-sc-fisheries-science",
+   "n": "B.F.Sc (Fisheries Science)",
+   "cat": "Agriculture",
+   "st": [
+    "pcb",
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "4 years",
+   "el": "Class 12 with Science (PCB or PCM, or Agriculture where offered); entrance as notified by the university or ICAR",
+   "ex": [
+    "icar",
+    "nta"
+   ],
+   "a": "fisheries aquaculture fish",
+   "fld": "agri",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "b-tech-in-dairy-technology",
+   "n": "B.Tech in Dairy Technology",
+   "cat": "Agriculture",
+   "st": [
+    "pcb",
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "4 years",
+   "el": "Class 12 with Physics, Chemistry and Maths or Biology; entrance as notified by the university or ICAR",
+   "ex": [
+    "icar",
+    "nta"
+   ],
+   "a": "dairy milk technology",
+   "fld": "agri",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "b-sc-sericulture",
+   "n": "B.Sc Sericulture",
+   "cat": "Agriculture",
+   "st": [
+    "pcb",
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3 to 4 years",
+   "el": "Class 12 with Science; university admission",
+   "ex": [],
+   "a": "sericulture silk",
+   "fld": "agri",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "agri-skill-courses-asci-krishi-vigyan-kendra",
+   "n": "Agri skill courses (ASCI / Krishi Vigyan Kendra)",
+   "cat": "Skills",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "Days to months",
+   "el": "Class 8 to 10 pass for most courses; farmers and rural youth can join; varies by course",
+   "ex": [
+    "nsdc",
+    "icar"
+   ],
+   "a": "kvk asci farmer skill training poultry dairy beekeeping mushroom",
+   "fld": "agri",
+   "lvl": "certificate",
+   "stg": [
+    "after8",
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "m-sc-agriculture-agronomy-soil-science-plant-bre",
+   "n": "M.Sc Agriculture (Agronomy, Soil Science, Plant Breeding and more)",
+   "cat": "Agriculture",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "B.Sc (Hons) Agriculture; ICAR or university entrance",
+   "ex": [
+    "icar"
+   ],
+   "a": "msc agriculture agronomy soil plant breeding",
+   "fld": "agri",
+   "lvl": "pg",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "m-sc-horticulture-forestry",
+   "n": "M.Sc Horticulture / Forestry",
+   "cat": "Agriculture",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "B.Sc (Hons) in the same subject; ICAR or university entrance",
+   "ex": [
+    "icar"
+   ],
+   "a": "msc horticulture forestry",
+   "fld": "agri",
+   "lvl": "pg",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "mvsc-master-of-veterinary-science",
+   "n": "MVSc (Master of Veterinary Science)",
+   "cat": "Veterinary",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "BVSc & AH; ICAR or university entrance",
+   "ex": [
+    "icar"
+   ],
+   "a": "mvsc veterinary masters",
+   "fld": "agri",
+   "lvl": "pg",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "m-f-sc-master-of-fisheries-science",
+   "n": "M.F.Sc (Master of Fisheries Science)",
+   "cat": "Agriculture",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "B.F.Sc; ICAR or university entrance",
+   "ex": [
+    "icar"
+   ],
+   "a": "mfsc fisheries masters",
+   "fld": "agri",
+   "lvl": "pg",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "mba-agribusiness-management",
+   "n": "MBA (Agribusiness Management)",
+   "cat": "Management",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Bachelor's degree (agriculture or any stream, as the institute allows); CAT, MAT or institute test",
+   "ex": [],
+   "a": "agribusiness abm mba agriculture",
+   "fld": "agri",
+   "lvl": "pg",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "phd-agriculture-and-allied-sciences",
+   "n": "PhD (Agriculture and Allied Sciences)",
+   "cat": "University",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "3 to 5 years",
+   "el": "Master's degree in the subject; ICAR or university entrance and interview",
+   "ex": [
+    "icar",
+    "ugc"
+   ],
+   "a": "phd agriculture research icar jrf",
+   "fld": "agri",
+   "lvl": "phd",
+   "stg": [
+    "postgrad"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "b-sc-hons-physics",
+   "n": "B.Sc (Hons) Physics",
+   "cat": "Science",
+   "st": [
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3 to 4 years",
+   "el": "Class 12 with Science (the same subject, plus Maths where needed); CUET-UG or university merit",
+   "ex": [
+    "nta"
+   ],
+   "a": "physics astronomy",
+   "fld": "sci",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "b-sc-hons-chemistry",
+   "n": "B.Sc (Hons) Chemistry",
+   "cat": "Science",
+   "st": [
+    "pcm",
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3 to 4 years",
+   "el": "Class 12 with Science (the same subject, plus Maths where needed); CUET-UG or university merit",
+   "ex": [
+    "nta"
+   ],
+   "a": "chemistry",
+   "fld": "sci",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "b-sc-hons-mathematics",
+   "n": "B.Sc (Hons) Mathematics",
+   "cat": "Science",
+   "st": [
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3 to 4 years",
+   "el": "Class 12 with Science (the same subject, plus Maths where needed); CUET-UG or university merit",
+   "ex": [
+    "nta"
+   ],
+   "a": "maths mathematics",
+   "fld": "sci",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "b-sc-hons-statistics",
+   "n": "B.Sc (Hons) Statistics",
+   "cat": "Science",
+   "st": [
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3 to 4 years",
+   "el": "Class 12 with Science (the same subject, plus Maths where needed); CUET-UG or university merit",
+   "ex": [
+    "nta"
+   ],
+   "a": "statistics data",
+   "fld": "sci",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "b-sc-zoology-botany",
+   "n": "B.Sc Zoology / Botany",
+   "cat": "Science",
+   "st": [
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3 to 4 years",
+   "el": "Class 12 with Science (the same subject, plus Maths where needed); CUET-UG or university merit",
+   "ex": [
+    "nta"
+   ],
+   "a": "zoology botany biology life science",
+   "fld": "sci",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "b-sc-geology-earth-science",
+   "n": "B.Sc Geology / Earth Science",
+   "cat": "Science",
+   "st": [
+    "pcm",
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3 to 4 years",
+   "el": "Class 12 with Science (the same subject, plus Maths where needed); CUET-UG or university merit",
+   "ex": [
+    "nta"
+   ],
+   "a": "geology earth science geoscience",
+   "fld": "sci",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "b-sc-electronics",
+   "n": "B.Sc Electronics",
+   "cat": "Science",
+   "st": [
+    "pcm"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3 to 4 years",
+   "el": "Class 12 with Science (the same subject, plus Maths where needed); CUET-UG or university merit",
+   "ex": [
+    "nta"
+   ],
+   "a": "electronics circuits",
+   "fld": "sci",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "bs-ms-integrated-m-sc-5-year-iiser-iisc-niser-an",
+   "n": "BS-MS / Integrated M.Sc (5-year, IISER, IISc, NISER and others)",
+   "cat": "Science",
+   "st": [
+    "pcm",
+    "pcb"
+   ],
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "5 years",
+   "el": "Class 12 with Science; IISER Aptitude Test, NEST, JEE or other entrance as notified",
+   "ex": [
+    "nta",
+    "jee-adv"
+   ],
+   "a": "research science iiser nest bs ms integrated",
+   "fld": "sci",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "m-sc-via-iit-jam-university-entrance",
+   "n": "M.Sc via IIT JAM / university entrance",
+   "cat": "Science",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "B.Sc in the subject; IIT JAM or university entrance (CUET-PG)",
+   "ex": [
+    "nta"
+   ],
+   "a": "jam msc iit pg science",
+   "fld": "sci",
+   "lvl": "pg",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "m-sc-data-science-statistics",
+   "n": "M.Sc Data Science / Statistics",
+   "cat": "Science",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Bachelor's degree with Maths or Statistics; university entrance",
+   "ex": [
+    "nta"
+   ],
+   "a": "data science statistics msc",
+   "fld": "sci",
+   "lvl": "pg",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "phd-science",
+   "n": "PhD (Science)",
+   "cat": "University",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "3 to 5 years",
+   "el": "Master's degree in the subject; CSIR-UGC NET (JRF), GATE or university entrance and interview",
+   "ex": [
+    "ugc",
+    "nta"
+   ],
+   "a": "phd research science csir net jrf",
+   "fld": "sci",
+   "lvl": "phd",
+   "stg": [
+    "postgrad"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "integrated-mba-ipm-after-class-12",
+   "n": "Integrated MBA / IPM (after Class 12)",
+   "cat": "Commerce",
+   "st": "any",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "5 years",
+   "el": "Class 12 pass in any stream; IPMAT or institute test",
+   "ex": [
+    "ipmat"
+   ],
+   "a": "ipm ipmat integrated mba iim",
+   "fld": "com",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "b-com-hons-accounting-and-finance",
+   "n": "B.Com (Hons) / Accounting and Finance",
+   "cat": "Commerce",
+   "st": "any",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "3 to 4 years",
+   "el": "Class 12 pass (Commerce with or without Maths preferred); CUET-UG or merit",
+   "ex": [
+    "nta"
+   ],
+   "a": "bcom accounting finance taxation",
+   "fld": "com",
+   "lvl": "ug",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "cfa-chartered-financial-analyst",
+   "n": "CFA (Chartered Financial Analyst)",
+   "cat": "Commerce",
+   "st": "any",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "About 2 to 4 years (3 exam levels)",
+   "el": "Bachelor's degree or final-year student; CFA Institute registration",
+   "ex": [],
+   "a": "cfa investment finance analyst",
+   "fld": "com",
+   "lvl": "prof",
+   "stg": [
+    "after12",
+    "graduation"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "acca-association-of-chartered-certified-accounta",
+   "n": "ACCA (Association of Chartered Certified Accountants)",
+   "cat": "Commerce",
+   "st": "any",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "About 3 years",
+   "el": "Class 12 pass for the Foundation route; graduates can enter higher",
+   "ex": [],
+   "a": "acca accountancy global",
+   "fld": "com",
+   "lvl": "prof",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "phd-commerce-and-management",
+   "n": "PhD (Commerce and Management)",
+   "cat": "University",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "3 to 5 years",
+   "el": "Master's degree (MBA, M.Com or similar); UGC-NET or university entrance",
+   "ex": [
+    "ugc"
+   ],
+   "a": "phd commerce management",
+   "fld": "com",
+   "lvl": "phd",
+   "stg": [
+    "postgrad"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "llb-3-year-after-graduation",
+   "n": "LLB (3-year, after graduation)",
+   "cat": "Law",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "3 years",
+   "el": "Bachelor's degree in any stream with the minimum marks set by the university; entrance such as DU LLB or state CET",
+   "ex": [],
+   "a": "llb law advocate lawyer",
+   "fld": "law",
+   "lvl": "ug",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "llm-master-of-laws",
+   "n": "LLM (Master of Laws)",
+   "cat": "Law",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "1 to 2 years",
+   "el": "LLB or 5-year integrated law degree; CLAT-PG, AILET or university entrance",
+   "ex": [
+    "clat",
+    "ailet"
+   ],
+   "a": "llm law masters",
+   "fld": "law",
+   "lvl": "pg",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "phd-arts-humanities-social-sciences-and-law",
+   "n": "PhD (Arts, Humanities, Social Sciences and Law)",
+   "cat": "University",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "3 to 5 years",
+   "el": "Master's degree in the subject; UGC-NET or university entrance and interview",
+   "ex": [
+    "ugc",
+    "nta"
+   ],
+   "a": "phd research humanities history literature law",
+   "fld": "arts",
+   "lvl": "phd",
+   "stg": [
+    "postgrad"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "college-lecturer-assistant-professor-ugc-net",
+   "n": "College lecturer / Assistant Professor (UGC-NET)",
+   "cat": "Education",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "Exam, then appointment",
+   "el": "Master's degree with the minimum marks set by UGC; UGC-NET qualified",
+   "ex": [
+    "nta",
+    "ugc"
+   ],
+   "a": "ugc net assistant professor lecturer jrf",
+   "fld": "edu",
+   "lvl": "job",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "d-el-ed-diploma-in-elementary-education",
+   "n": "D.El.Ed (Diploma in Elementary Education)",
+   "cat": "Education",
+   "st": "any",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Class 12 pass with the minimum marks set by the state; state admission",
+   "ex": [],
+   "a": "deled elementary teacher primary",
+   "fld": "edu",
+   "lvl": "diploma",
+   "stg": [
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "b-ed-2-year-after-graduation",
+   "n": "B.Ed (2-year, after graduation)",
+   "cat": "Education",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Bachelor's degree with the minimum marks set by the university; state or university entrance",
+   "ex": [],
+   "a": "bed teacher school secondary",
+   "fld": "edu",
+   "lvl": "ug",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "m-ed-master-of-education",
+   "n": "M.Ed (Master of Education)",
+   "cat": "Education",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "B.Ed (or integrated B.Ed); university entrance",
+   "ex": [],
+   "a": "med education teacher trainer",
+   "fld": "edu",
+   "lvl": "pg",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "school-teacher-eligibility-ctet-state-tet",
+   "n": "School teacher eligibility (CTET / state TET)",
+   "cat": "Education",
+   "st": "any",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "Exam, then recruitment",
+   "el": "Teaching qualification (D.El.Ed or B.Ed) for the level taught; CTET or state TET",
+   "ex": [],
+   "a": "ctet tet teacher eligibility",
+   "fld": "edu",
+   "lvl": "job",
+   "stg": [
+    "graduation",
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "m-des-master-of-design",
+   "n": "M.Des (Master of Design)",
+   "cat": "Design",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Bachelor's degree in design, engineering, architecture or similar; NID, CEED or institute test",
+   "ex": [
+    "nid",
+    "uceed"
+   ],
+   "a": "mdes design masters",
+   "fld": "design",
+   "lvl": "pg",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "ma-journalism-and-mass-communication-mjmc",
+   "n": "MA Journalism and Mass Communication (MJMC)",
+   "cat": "Design",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "Bachelor's degree in any stream; CUET-PG or university test",
+   "ex": [
+    "nta"
+   ],
+   "a": "mjmc journalism media masters",
+   "fld": "design",
+   "lvl": "pg",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "graphic-design-animation-certificate",
+   "n": "Graphic Design / Animation certificate",
+   "cat": "Design",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "3 months to 1 year",
+   "el": "Class 10 or 12 pass; institute admission",
+   "ex": [
+    "nsdc"
+   ],
+   "a": "graphic design animation photoshop certificate",
+   "fld": "design",
+   "lvl": "certificate",
+   "stg": [
+    "after10",
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "m-p-ed-master-of-physical-education",
+   "n": "M.P.Ed (Master of Physical Education)",
+   "cat": "Sports",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "2 years",
+   "el": "B.P.Ed or equivalent; university entrance",
+   "ex": [],
+   "a": "mped physical education sports teacher",
+   "fld": "sport",
+   "lvl": "pg",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "diploma-in-sports-coaching-nis",
+   "n": "Diploma in Sports Coaching (NIS)",
+   "cat": "Sports",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "About 1 year",
+   "el": "Graduate or an accomplished sportsperson; confirm the exact rule on the NIS site",
+   "ex": [
+    "nis"
+   ],
+   "a": "nis patiala coach coaching sports",
+   "fld": "sport",
+   "lvl": "diploma",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "cds-combined-defence-services-after-graduation",
+   "n": "CDS (Combined Defence Services) after graduation",
+   "cat": "Defence",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "non-general",
+   "dur": "Exam, then training",
+   "el": "Bachelor's degree (engineering for some entries); age and fitness limits; UPSC CDS",
+   "ex": [
+    "upsc",
+    "army",
+    "navy",
+    "iaf"
+   ],
+   "a": "cds officer army navy air force ima ota",
+   "fld": "avdef",
+   "lvl": "job",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "govt"
+  },
+  {
+   "id": "afcat-air-force-officer-after-graduation",
+   "n": "AFCAT (Air Force officer) after graduation",
+   "cat": "Defence",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "non-general",
+   "dur": "Exam, then training",
+   "el": "Bachelor's degree with Maths and Physics at Class 12 for flying and technical branches; age and fitness limits",
+   "ex": [
+    "iaf"
+   ],
+   "a": "afcat air force officer",
+   "fld": "avdef",
+   "lvl": "job",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "govt"
+  },
+  {
+   "id": "agniveer-vayu-navy-agniveer-after-class-12",
+   "n": "Agniveer Vayu / Navy Agniveer (after Class 12)",
+   "cat": "Defence",
+   "st": "any",
+   "lv": [
+    "after12"
+   ],
+   "tp": "non-general",
+   "dur": "4-year engagement",
+   "el": "Class 12 with Physics, Chemistry and Maths for most entries; age and fitness limits",
+   "ex": [
+    "iaf",
+    "navy"
+   ],
+   "a": "agniveer vayu navy air force sailor airman",
+   "fld": "avdef",
+   "lvl": "job",
+   "stg": [
+    "after12"
+   ],
+   "sec": "govt"
+  },
+  {
+   "id": "central-armed-police-forces-assistant-commandant",
+   "n": "Central Armed Police Forces (Assistant Commandant) via UPSC",
+   "cat": "Government jobs",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "Exam, then training",
+   "el": "Bachelor's degree; age and physical standards; UPSC CAPF (AC)",
+   "ex": [
+    "upsc"
+   ],
+   "a": "capf assistant commandant bsf crpf cisf itbp ssb",
+   "fld": "govt",
+   "lvl": "job",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "govt"
+  },
+  {
+   "id": "upsc-engineering-services-ese-ies",
+   "n": "UPSC Engineering Services (ESE / IES)",
+   "cat": "Government jobs",
+   "st": [
+    "pcm"
+   ],
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "Exam, then training",
+   "el": "Bachelor's degree in engineering; UPSC ESE",
+   "ex": [
+    "upsc"
+   ],
+   "a": "ese ies engineering services railway pwd",
+   "fld": "govt",
+   "lvl": "job",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "govt"
+  },
+  {
+   "id": "ssc-gd-constable-after-class-10",
+   "n": "SSC GD Constable (after Class 10)",
+   "cat": "Government jobs",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "Exam, then training",
+   "el": "Class 10 pass; age and physical standards",
+   "ex": [],
+   "a": "ssc gd constable bsf crpf cisf",
+   "fld": "govt",
+   "lvl": "job",
+   "stg": [
+    "after10"
+   ],
+   "sec": "govt"
+  },
+  {
+   "id": "railway-rrb-ntpc-and-other-recruitment",
+   "n": "Railway RRB NTPC and other recruitment",
+   "cat": "Government jobs",
+   "st": "any",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "Exam, then appointment",
+   "el": "Class 12 or graduation depending on the post; age limits",
+   "ex": [],
+   "a": "rrb ntpc railway clerk ticket station master",
+   "fld": "govt",
+   "lvl": "job",
+   "stg": [
+    "after12",
+    "graduation"
+   ],
+   "sec": "govt"
+  },
+  {
+   "id": "state-public-service-commission-exams",
+   "n": "State Public Service Commission exams",
+   "cat": "Government jobs",
+   "st": "any",
+   "lv": [
+    "graduation"
+   ],
+   "tp": "general",
+   "dur": "Exam, then appointment",
+   "el": "Bachelor's degree; age limit and domicile rules differ by state",
+   "ex": [],
+   "a": "state psc civil services kpsc tnpsc mpsc",
+   "fld": "govt",
+   "lvl": "job",
+   "stg": [
+    "graduation"
+   ],
+   "sec": "govt"
+  },
+  {
+   "id": "state-police-recruitment-constable-and-sub-inspe",
+   "n": "State Police recruitment (constable and sub-inspector)",
+   "cat": "Government jobs",
+   "st": "any",
+   "lv": [
+    "after12"
+   ],
+   "tp": "general",
+   "dur": "Exam and fitness test",
+   "el": "Class 12 (constable) or graduation (sub-inspector); age, height and fitness rules differ by state",
+   "ex": [],
+   "a": "police constable si state recruitment",
+   "fld": "govt",
+   "lvl": "job",
+   "stg": [
+    "after12",
+    "graduation"
+   ],
+   "sec": "govt"
+  },
+  {
+   "id": "nielit-ccc-o-level-a-level-computer-courses",
+   "n": "NIELIT CCC / O Level / A Level computer courses",
+   "cat": "Computing",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "80 hours to 1 year, depending on the level",
+   "el": "Class 10 pass or above; varies by level; confirm on the NIELIT site",
+   "ex": [],
+   "a": "nielit ccc o level a level computer basic",
+   "fld": "it",
+   "lvl": "certificate",
+   "stg": [
+    "after10",
+    "after12",
+    "graduation"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "dca-diploma-in-computer-applications-tally-and-g",
+   "n": "DCA (Diploma in Computer Applications) / Tally and GST",
+   "cat": "Computing",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "3 months to 1 year",
+   "el": "Class 10 or 12 pass; institute admission",
+   "ex": [
+    "nsdc"
+   ],
+   "a": "dca tally gst computer office accounting data entry",
+   "fld": "it",
+   "lvl": "certificate",
+   "stg": [
+    "after10",
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "beautician-and-hair-stylist-short-courses",
+   "n": "Beautician and hair stylist short courses",
+   "cat": "Skills",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "3 to 6 months",
+   "el": "Class 8 or 10 pass; varies by course",
+   "ex": [
+    "nsdc",
+    "skillindia"
+   ],
+   "a": "beauty salon makeup hair stylist short course",
+   "fld": "beauty",
+   "lvl": "certificate",
+   "stg": [
+    "after8",
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "solar-pv-installer-suryamitra-and-ev-technician-",
+   "n": "Solar PV installer (Suryamitra) and EV technician short courses",
+   "cat": "Skills",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "Months",
+   "el": "Class 10 or ITI pass for most courses; varies by training partner",
+   "ex": [
+    "nsdc",
+    "skillindia"
+   ],
+   "a": "solar suryamitra ev electric vehicle technician short course",
+   "fld": "trade",
+   "lvl": "certificate",
+   "stg": [
+    "after10",
+    "after12"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "retail-customer-care-and-security-short-courses-",
+   "n": "Retail, customer care and security short courses (NSDC)",
+   "cat": "Skills",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "Weeks to months",
+   "el": "Class 8 to 12 pass depending on the job role",
+   "ex": [
+    "nsdc",
+    "skillindia"
+   ],
+   "a": "retail customer care bpo security guard fire safety short course",
+   "fld": "trade",
+   "lvl": "certificate",
+   "stg": [
+    "after8",
+    "after10"
+   ],
+   "sec": "both"
+  },
+  {
+   "id": "national-apprenticeship-promotion-scheme-naps",
+   "n": "National Apprenticeship Promotion Scheme (NAPS)",
+   "cat": "Skills",
+   "st": "any",
+   "lv": [
+    "after10"
+   ],
+   "tp": "general",
+   "dur": "1 to 3 years",
+   "el": "Class 8 pass or above, or ITI, diploma or degree holders (depends on the trade); employer selects",
+   "ex": [
+    "dgt",
+    "skillindia"
+   ],
+   "a": "naps apprenticeship stipend on the job training",
+   "fld": "trade",
+   "lvl": "apprenticeship",
+   "stg": [
+    "after8",
+    "after10",
+    "after12"
+   ],
+   "sec": "both"
+  }
+ ]
+}

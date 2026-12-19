@@ -1,0 +1,7 @@
+{
+ "schemaVersion": 1,
+ "_note": "Owner switches for the Explore page. showNews: the news feed sub-tab (hidden for now).",
+ "showNews": false,
+ "showCareerPath": true,
+ "showCourses": true
+}

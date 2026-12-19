@@ -1,0 +1,20 @@
+// Scholarship inputs typed in spreadsheet cells: income and category are read strictly (audit 2026-12-05, findings 1-3).
+import { calculateScholarshipEligibility, parseIncome } from '../bal/scholarship/scholarship-eligibility-engine.js';
+let fail = 0; const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) fail++; };
+const need = { eligibilityType: 'Need-only', minAcademicAvg: 0, maxFamilyIncome: 300000, noFailRule: 'No', attendanceFloor: 99, categoryQuota: 0, weightAcademic: 50, weightConsistency: 15, weightGrowth: 35, passThreshold: 35 };
+const cat = { ...need, eligibilityType: 'Category-based' };
+const st = (income, category = 'OBC') => ({ id: 'S', name: 'X', annualFamilyIncome: income, category, analysis: { testAvgs: [70, 72], totalAbsent: 0 } });
+const run = (s, cfg = need) => calculateScholarshipEligibility([s], cfg)[0];
+ok(parseIncome('250000') === 250000 && parseIncome('250,000') === 250000 && parseIncome('2,50,000') === 250000, 'plain, Western and Indian grouping read in full');
+ok(parseIncome('₹ 2,50,000') === 250000 && parseIncome('Rs. 250000') === 250000 && parseIncome('INR250000.50') === 250000.5, 'currency symbol and decimals');
+ok(['2,50,0000', '250000abc', '2,5,0,000', '1e5', '-5', '12 000', 'abc', ''].every(v => parseIncome(v) === null), 'malformed values are refused');
+ok(run(st('2,50,000')).eligible === true, 'Indian grouping 2,50,000 under 3,00,000 is eligible (was read as 2)');
+ok(run(st('250000abc')).eligible === false && run(st('250000abc')).dataComplete === false, '250000abc is data missing, not eligible');
+ok(run(st('9,00,000')).eligible === false && run(st('9,00,000')).reasonCodes.includes('income_exceeds_max'), '9,00,000 is over the limit');
+ok(run(st('2,50,000x')).reasonCodes.includes('income_data_missing'), 'malformed income gives the existing "income data missing" reason');
+ok(run(st(0)).eligible === true && run(st('0')).eligible === true, 'income 0 is a real value (number and text)');
+ok(run(st(null)).dataComplete === false && run(st('')).dataComplete === false, 'blank income stays missing');
+ok(run(st('1', 'Bogus'), cat).eligible === false && run(st('1', 'Bogus'), cat).dataComplete === false, 'unknown category is data missing, not eligible');
+ok(run(st('1', 'obc'), cat).eligible === true && run(st('1', 'EWS'), cat).eligible === true, 'known categories, any case');
+ok(run(st('1', 'General'), cat).eligible === false && run(st('1', 'General'), cat).reasonCodes.includes('category_not_eligible'), 'General is not eligible, with its reason');
+process.exit(fail ? 1 : 0);

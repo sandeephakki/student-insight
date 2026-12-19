@@ -1,0 +1,25 @@
+// Pack app mode lock rules: PIN wrap, wrong PIN, device key, waits after wrong tries, idle lock.
+import * as L from '../bal/teacher-pack/pack-lock.js';
+let n = 0; const ok = (m, c) => { if (!c) { console.error('FAIL', m); process.exit(1); } n++; };
+ok('pin format', L.validPin('0042') && !L.validPin('42') && !L.validPin('12345') && !L.validPin('12a4') && !L.validPin(1234) && !L.validPin(''));
+const pw = 'Sample-Teacher-123';
+const w = await L.wrapWithPin('4821', pw, 1000);
+ok('wrapped text hides the password', !JSON.stringify(w).includes(pw) && w.iter === 1000);
+ok('right PIN returns the password', (await L.unwrapWithPin('4821', w)) === pw);
+ok('wrong PIN returns null', (await L.unwrapWithPin('4822', w)) === null);
+ok('non-PIN returns null', (await L.unwrapWithPin('48', w)) === null);
+let threw = false; try { await L.wrapWithPin('12', pw); } catch { threw = true; } ok('bad PIN refused at set up', threw);
+const w2 = await L.wrapWithPin('4821', pw, 1000);
+ok('each wrap is different (salt, iv)', w.ct !== w2.ct && w.salt !== w2.salt);
+const k = await L.newDeviceKey(); const dw = await L.wrapWithKey(k, pw);
+ok('device key round trip', (await L.unwrapWithKey(k, dw)) === pw);
+ok('another device key fails', (await L.unwrapWithKey(await L.newDeviceKey(), dw)) === null);
+ok('no key, no wrapped text: null', (await L.unwrapWithKey(null, dw)) === null && (await L.unwrapWithKey(k, null)) === null);
+ok('no wait for the first 5 wrong tries', [0, 1, 2, 3, 4].every(f => L.waitAfter(f) === 0));
+ok('wait starts at 30 s and doubles', L.waitAfter(5) === 30000 && L.waitAfter(6) === 60000 && L.waitAfter(7) === 120000);
+ok('wait caps at 30 minutes', L.waitAfter(30) === 30 * 60 * 1000);
+let r = { fails: 0, until: 0 }; for (let i = 0; i < 5; i++) r = L.afterTry(r, false, 1000);
+ok('5th wrong try starts the wait', r.fails === 5 && r.until === 1000 + 30000 && L.waitLeft(r, 2000) === 29000 && L.waitLeft(r, 40000) === 0);
+ok('a right try clears it', JSON.stringify(L.afterTry(r, true)) === '{"fails":0,"until":0}');
+ok('idle lock', !L.shouldLock(0, 99999) && !L.shouldLock(1000, 1000 + 60000) && L.shouldLock(1000, 1000 + L.IDLE_MS) && L.shouldLock(1000, 1000 + 10 * L.IDLE_MS));
+console.log(`ALL PASS (${n})`);

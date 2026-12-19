@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "_note": "Owner setting (not for users). Change \"active\" to switch the whole app. Preview without changing it: open the site with ?theme=theme-1 or ?theme=theme-2 (add ?theme=reset to clear the preview).",
+  "active": "theme-2",
+  "themes": {
+    "theme-1": {
+      "name": "Theme 1: original look (frozen)",
+      "css": "themes/theme-1/theme.css"
+    },
+    "theme-2": {
+      "name": "Theme 2: proposed look",
+      "css": "themes/theme-2/theme.css",
+      "js": "themes/theme-2/theme.js"
+    }
+  }
+}

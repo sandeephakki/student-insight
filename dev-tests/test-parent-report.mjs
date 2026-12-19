@@ -1,0 +1,27 @@
+// Parent report: what was taught in the period, homework still due, what is next, attendance; one A4 portrait page per student.
+import assert from 'node:assert/strict';
+import { jsPDF } from 'jspdf';
+globalThis.window = globalThis; globalThis.document = { createElement: () => ({ getContext: () => ({ measureText: s => ({ width: String(s).length * 5 }) }) }) };
+const { reportModel, drawParentReportPDF, buildParentReportBlob } = await import('../bal/common/parent-report.js');
+let n = 0; const ok = m => console.log(`ok ${++n} ${m}`);
+const labels = { title: 'Portion report', period: 'Period', student: 'Student', cls: 'Class', id: 'ID', att: 'Attendance', att_line: '{p} of {n} periods present ({pct}%)', subject: 'Subject', taught: 'Taught this period', hw: 'Homework (due date)', next: 'Up next', due: 'due', dash: '-', sofar: '{a} of {b} chapters so far', empty: 'No subjects yet.', prepared: 'Prepared by {t}', page: 'Page', of: 'of' };
+const subjects = [{ id: 1, name: 'Maths' }, { id: 2, name: 'Science' }, { id: 3, name: 'Hindi' }];
+const chapters = [1, 2, 3, 4].map(i => ({ id: i, sub: 1, no: String(i), name: ['Fractions', 'Decimals', 'Algebra', 'Ratio'][i - 1] })).concat([{ id: 5, sub: 2, no: '1', name: 'Plants' }, { id: 6, sub: 2, no: '2', name: 'Animals' }]);
+const taught = [{ c: 1, d: '2026-12-01', h: '', u: '' }, { c: 2, d: '2026-12-15', h: 'Ex 2.1 sums 1-10', u: '2026-12-19' }, { c: 3, d: '2026-12-17', h: '', u: '' }, { c: 5, d: '2026-12-16', h: 'Draw a leaf', u: '' }];
+const fmt = s => s.slice(8) + '/' + s.slice(5, 7);
+const m = reportModel({ inst: { name: 'Sample School' }, yearLabel: '2026-27', className: 'Class-7 A', student: { id: '2026S0001', name: 'Asha Rao' }, from: '2026-12-12', to: '2026-12-18', subjects, chapters, taught, attendance: { present: 18, total: 20 }, teacherName: 'Meena Krishnan', fmt, labels });
+const maths = m.rows[0];
+assert.deepEqual(maths.done, ['2. Decimals (15/12)', '3. Algebra (17/12)']); ok('chapters taught inside the period are listed with their dates');
+assert.ok(!maths.done.some(x => x.startsWith('1.'))); ok('a chapter taught before the period is not repeated');
+assert.deepEqual(maths.hw, ['2. Ex 2.1 sums 1-10 (due 19/12)']); ok('homework with its due date is listed');
+assert.deepEqual(maths.next, ['4. Ratio']); assert.equal(maths.sofar, 3); assert.equal(maths.total, 4); ok('the next chapter and the progress so far are right');
+assert.equal(m.rows.length, 2); ok('a subject with no chapters is left out');
+assert.deepEqual(m.rows[1].next, ['2. Animals']); assert.deepEqual(m.rows[1].hw, ['1. Draw a leaf']); ok('homework without a due date is shown while it is recent');
+assert.equal(m.att.text, '18 of 20 periods present (90%)'); ok('attendance is one line');
+assert.equal(reportModel({ ...{ inst: {}, className: 'c', student: { name: 'x' }, from: '2026-12-12', to: '2026-12-18', subjects, chapters, taught: [], teacherName: '', fmt, labels }, attendance: null }).att, null); ok('no attendance data means no attendance line');
+const models = ['Asha Rao', 'Bala Kumar', 'Chitra N'].map(name => reportModel({ inst: { name: 'Sample School' }, yearLabel: '2026-27', className: 'Class-7 A', student: { id: '', name }, from: '2026-12-12', to: '2026-12-18', subjects, chapters, taught, attendance: null, teacherName: 'Meena Krishnan', fmt, labels }));
+const doc = new jsPDF('p', 'mm', 'a4'); drawParentReportPDF(doc, models);
+assert.equal(doc.internal.getNumberOfPages(), 3); assert.ok(Math.abs(doc.internal.pageSize.getWidth() - 210) < 0.5 && Math.abs(doc.internal.pageSize.getHeight() - 297) < 0.5); ok('three students make three A4 portrait pages');
+assert.ok(buildParentReportBlob(jsPDF, models).size > 2000); ok('a PDF is produced');
+drawParentReportPDF(new jsPDF('p', 'mm', 'a4'), [reportModel({ inst: {}, className: 'c', student: { name: 'x' }, from: '2026-12-12', to: '2026-12-18', subjects: [], chapters: [], taught: [], teacherName: '', fmt, labels })]); ok('a class with no chapters draws a note, not an error');
+console.log(`ALL PASS (${n})`);

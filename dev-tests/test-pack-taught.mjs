@@ -1,0 +1,22 @@
+// Taught dates in the pack: set, validate, clear, ledger entry, backup diff and refresh merge.
+import assert from 'node:assert/strict';
+import { createState } from '../bal/teacher-pack/pack-model.js';
+import { getTaught, setTaught, diffTaught } from '../bal/teacher-pack/pack-taught.js';
+let n = 0; const ok = m => console.log(`ok ${++n} ${m}`);
+const payload = () => ({ format: 1, ledger: { v: 1, entries: [], ingested_upto: 0 }, sections: [{ class_id: 1, class: 'Class-7', section: 'A', subject_ids: [1], subjects: [{ id: 1, name: 'Maths' }, { id: 2, name: 'Science' }], tests: [], students: [], cells: [], extras: [], ch: [{ id: 1, sub: 1, no: '1', name: 'Fractions' }, { id: 3, sub: 2, no: '1', name: 'Plants' }], pt: [], tg: [] }] });
+const T = '2026-07-20';
+const st = createState(payload());
+assert.equal(getTaught(st, 0, 1), null); ok('a new chapter has no taught date');
+let r = setTaught(st, 0, 1, { d: '2026-07-15', h: 'Page 12 sums', u: '2026-07-18' }, T);
+assert.deepEqual(r, { ok: true, changed: true }); assert.deepEqual(getTaught(st, 0, 1), { d: '2026-07-15', h: 'Page 12 sums', u: '2026-07-18' }); ok('a taught date with homework is saved');
+const e = st.payload.ledger.entries[0]; assert.equal(e.kind, 'tg'); assert.equal(e.rec, '0|tg|1'); assert.deepEqual(JSON.parse(e.val), ['2026-07-15', '2026-07-18', 'Page 12 sums']); assert.equal(st.changes, 1); ok('it writes one ledger entry and counts one change');
+assert.equal(setTaught(st, 0, 1, { d: '2026-07-15', h: 'Page 12 sums', u: '2026-07-18' }, T).changed, false); assert.equal(st.changes, 1); ok('saving the same values again changes nothing');
+assert.equal(setTaught(st, 0, 3, { d: '2026-07-15' }, T).code, 'not_yours'); ok('a chapter of another teacher\'s subject is refused');
+assert.equal(setTaught(st, 0, 1, { d: '15/07/2026' }, T).code, 'date'); assert.equal(setTaught(st, 0, 1, { d: '2026-02-30' }, T).code, 'date'); ok('badly formed and impossible dates are refused');
+assert.equal(setTaught(st, 0, 1, { d: '2026-08-30' }, T).code, 'future'); ok('a date well in the future is refused');
+assert.equal(setTaught(st, 0, 1, { d: '2026-07-15', u: '2026-07-10' }, T).code, 'due'); ok('a due date before the taught date is refused');
+assert.equal(setTaught(st, 0, 1, { d: '', h: 'x' }, T).code, 'need_date'); assert.equal(setTaught(st, 0, 1, { d: '2026-07-15', h: 'a'.repeat(301) }, T).code, 'homework'); ok('homework needs a date and stays within 300 characters');
+const base = createState(JSON.parse(JSON.stringify(payload())));
+assert.deepEqual(diffTaught(base, st), ['0|tg|1']); ok('a backup copy shows the chapter as different');
+assert.equal(setTaught(st, 0, 1, { d: '', h: '', u: '' }, T).changed, true); assert.equal(getTaught(st, 0, 1), null); assert.equal(st.payload.ledger.entries.length, 2); ok('clearing the date removes it and records the change');
+console.log(`ALL PASS (${n})`);

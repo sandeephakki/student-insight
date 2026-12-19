@@ -1,0 +1,271 @@
+/* Theme 2 — "Calm green". Loaded ON TOP of the base css/ (Theme 1). Colours, type, spacing and arrangement only:
+   never features, buttons or behaviour. Designed from four mockups: Home, Results, Careers, Help menu.
+   One top bar (logo, Insight | Careers, language, Help), tinted side rails, navy footer. The step row is hidden: its
+   items (Setup, Sample files, About, FAQ) live in the Help menu (theme.js clicks the real buttons).
+   Tokens: ink #1d1d1f, page #f5f5f7, brand green #0F5C4E, mint #E8F5F1 / #EAF3F0, accent mint #7FC4B3, navy #0f2041. */
+/* Inter 5.3.1 (OFL-1.1), bundled with the app: no internet font request. Other scripts fall back to the system font. */
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/inter-latin-ext-wght-normal.woff2) format("woff2-variations");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/inter-latin-wght-normal.woff2) format("woff2-variations");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+
+:root{
+  --t2-ink:#1d1d1f;--t2-muted:#6c6c71;--t2-line:#e0e0e0;--t2-rail:#EAF3F0;--t2-mint:#E8F5F1;--t2-accent:#7FC4B3;
+  --t2-navy:#0f2041;--t2-hero:linear-gradient(135deg,#0f2041 0%,#1e3a5f 52%,#1a5c50 100%);
+  --t2-shadow:0 2px 4px rgba(15,32,65,.06),0 20px 44px rgba(15,32,65,.14);
+  --c-bg:#f5f5f7;--c-primary-soft:#E8F5F1;--c-border:#e0e0e0;
+  --font:Inter,"SF Pro Text",system-ui,-apple-system,"Segoe UI",sans-serif;--font-display:Inter,"SF Pro Display",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --topbar-h:58px;--stepper-h:40px;--content-top:98px;--footer-h:40px;
+  --panel-start-width:260px;--panel-end-width:288px;--shell-divider-width:6px;
+  --r:12px;--r-sm:10px;--r-card:14px;
+}
+[data-theme="dark"]{
+  --t2-ink:#f2f4f3;--t2-muted:#a3aeaa;--t2-line:#2b3834;--t2-rail:#10201c;--t2-mint:#17332c;--t2-navy:#08111f;
+  --c-bg:#101413;--c-border:#2b3834;--c-primary-soft:#17332c;
+}
+body{font-family:var(--font);-webkit-font-smoothing:antialiased}
+a:focus-visible,button:focus-visible{outline:3px solid var(--t2-accent);outline-offset:3px}
+
+/* ───────── Top bar: one row ───────── */
+#topbar{height:58px;padding:0 20px;gap:16px;background:var(--c-surface);backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom:1px solid var(--t2-line)}
+#topbar .logo{font-size:17px;font-weight:600;letter-spacing:-.01em;gap:10px;flex:0 0 auto}
+#topbar .logo img{width:30px;height:30px;border-radius:8px}
+#topbar .spacer{flex:1}
+/* Step row: kept as a slim breadcrumb (Home › Insights, and Marks when a teacher pack is open) so every screen stays reachable.
+   Setup, Sample files, About and FAQ moved to the Help menu. */
+#stepper{top:58px;height:40px;padding:0 20px;gap:2px;background:var(--c-surface);backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom:1px solid var(--t2-line);box-shadow:none}
+#stepper .step-cta,#stepper .nav-home-only,#stepper .nav-setup-tab,#stepper [data-step="setup"],#stepper [data-step="samplefiles"],#stepper [data-step="about"],#stepper [data-step="faq"]{display:none!important}
+#stepper .step-item{height:40px;padding:0 10px;font-size:14px;font-weight:500;color:var(--t2-muted);border-radius:8px;border-bottom:0;box-shadow:none}
+#stepper .step-item.active{background:transparent;color:var(--c-primary);font-weight:600}
+#stepper .step-item .step-num{width:20px;height:20px;font-size:12px}
+#stepper .step-sep{color:var(--t2-line)}
+body.explore-active #stepper{display:none!important}
+.t2-tabs-top #topbar .studin-tabs{margin:0 0 0 10px;padding:3px;gap:2px;background:var(--c-bg);border:0;border-radius:10px;flex:0 0 auto;height:auto}
+.t2-tabs-top #topbar .studin-tab{height:36px;min-width:0;padding:0 16px;border:0;border-radius:8px;font-size:14px;font-weight:500;color:var(--t2-muted);background:transparent}
+.t2-tabs-top #topbar .studin-tab:hover{color:var(--c-primary)}
+.t2-tabs-top #topbar .studin-tab.active{background:var(--t2-mint);color:var(--c-primary);font-weight:600}
+/* language + country: quiet, no boxes until hovered */
+#i18n-selector{gap:2px!important;margin-right:4px!important}
+#i18n-selector select{border-color:transparent!important;background:transparent!important;color:var(--t2-muted)!important;font-size:14px!important;padding:6px 6px!important;min-height:36px;border-radius:8px!important;cursor:pointer}
+#i18n-selector select:hover,#i18n-selector select:focus{background:var(--c-bg)!important;border-color:var(--t2-line)!important}
+#theme-toggle{background:var(--c-bg)!important;margin-right:0!important}
+#env-badge{font-size:11px}
+.session-badge{background:var(--t2-mint);color:var(--c-primary)}
+/* Help menu (built by theme.js) */
+.t2-help{position:relative;flex:0 0 auto}
+.t2-help-btn{min-height:44px;display:inline-flex;align-items:center;gap:4px;padding:0 6px;border:0;background:none;font:inherit;font-size:14px;font-weight:600;color:var(--c-primary);cursor:pointer;border-radius:8px}
+.t2-help-menu{position:absolute;right:0;top:calc(100% + 6px);min-width:260px;background:var(--c-surface);border:1px solid var(--t2-line);border-radius:14px;box-shadow:var(--t2-shadow);padding:8px;z-index:1200}
+.t2-help-menu[hidden]{display:none}
+.t2-help-item{display:flex;align-items:center;width:100%;min-height:44px;padding:0 14px;border:0;background:none;border-radius:10px;font:inherit;font-size:15px;font-weight:500;color:var(--t2-ink);text-align:left;cursor:pointer}
+.t2-help-item:hover,.t2-help-item:focus-visible{background:var(--t2-mint);color:var(--c-primary)}
+.t2-help-sep{height:1px;margin:6px 8px;background:var(--t2-line)}
+
+/* ───────── Shell: rails ───────── */
+#app-shell-body{margin-top:var(--content-top);height:calc(100dvh - var(--content-top) - 40px)}
+#app-shell-body{grid-template-columns:var(--panel-start-width) var(--shell-divider-width) minmax(0,1fr) var(--shell-divider-width) var(--panel-end-width)}
+.shell-divider{display:block;background:var(--t2-rail)}
+.shell-divider:hover,.shell-divider.shell-divider-active{background:var(--t2-line)}
+@media (max-width:768px){.shell-divider{display:none}}
+body.tp-open .shell-divider{display:none!important}
+.shell-divider::after{width:2px;background:var(--t2-line);border-radius:2px}
+.shell-divider:hover::after,.shell-divider.shell-divider-active::after{background:var(--c-primary)}
+.shell-panel{background:var(--t2-rail);border:0;border-right:1px solid var(--t2-line)}
+#shell-panel-end{border-right:0;border-left:1px solid var(--t2-line)}
+.shell-panel[data-collapsed="true"]{background:var(--t2-rail)}
+.shell-panel-toggle{height:auto;padding:18px 18px 6px;background:transparent;border:0}
+.shell-panel-title,.shell-panel-toggle{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--c-primary)}
+.shell-panel-toggle svg{width:14px;height:14px;flex:0 0 auto;color:var(--c-primary)}
+.shell-panel[data-collapsed="true"] .shell-panel-toggle{padding:18px 0 6px;justify-content:center}
+.shell-panel-content{padding:6px 18px 18px}
+.shell-panel-footer-link{padding:10px 18px;border-top:1px solid var(--t2-line);background:transparent}
+.shell-panel-footer-link a{color:var(--t2-muted);font-size:13px}
+#app-shell-body #main{background:var(--c-bg)}
+#main:has(#panel-home.active){padding:0;overflow:hidden}
+@media (max-height:700px){#main:has(#panel-home.active) #panel-home{zoom:.92}}
+@media (max-height:600px){#main:has(#panel-home.active) #panel-home{zoom:.82}}
+
+/* left rail list ("Look at"): white 44px boxes, the active one outlined in green */
+.bucket-desc,.bucket-icon{display:none!important}
+.bucket-row{display:flex!important;flex-direction:row!important;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:8px;min-height:44px;padding:0 14px;margin:0 0 8px;border:1px solid var(--t2-line);border-radius:10px;background:var(--c-surface);box-shadow:none;font-size:15px;font-weight:500;color:var(--t2-ink)}
+.bucket-row>*:first-child{flex:1 1 auto}
+.bucket-row:hover{border-color:var(--c-primary)}
+.bucket-row.active,.bucket-row[aria-pressed="true"],.bucket-row.selected{background:var(--t2-mint);border:1.5px solid var(--c-primary);color:var(--c-primary);font-weight:600}
+.bucket-label{font-size:15px;font-weight:inherit;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bucket-text{min-width:0}
+.bucket-badge{flex:0 0 auto;white-space:nowrap;background:none;padding:0;font-size:13px;font-weight:500;color:var(--t2-muted)}
+.shell-panel-content .bucket-row{flex-wrap:nowrap;padding:0 10px}
+.shell-panel-content .bucket-text{flex:1 1 auto;min-width:0}
+.shell-panel-content .bucket-label{font-size:14px;overflow-wrap:normal}
+.shell-panel-content .bucket-badge{margin-inline-start:0;padding:0;font-size:13px}
+.bucket-count,.bucket-row .count{font-size:13px;color:var(--t2-muted);font-weight:500}
+
+/* ───────── Home ───────── */
+#panel-home{padding:0!important;max-width:none;margin:0!important}
+#panel-home>div:first-child{border-radius:0!important;margin:0!important;padding:48px 32px 88px!important;background:var(--t2-hero)!important;box-shadow:none}
+#panel-home>div:first-child>div[style*="absolute"]{display:none!important}
+#panel-home>div:first-child h1{font-size:clamp(24px,2.6vw,36px)!important;line-height:1.1!important;font-weight:700!important;letter-spacing:-.03em;text-shadow:none!important;color:#fff}
+#panel-home>div:first-child [data-action="toggleTrust"]{background:rgba(255,255,255,.12)}
+#home-paths-grid{max-width:640px;width:calc(100% - 64px);margin:-60px auto 8px!important;position:relative;z-index:2}
+#home-paths-grid>.card{background:var(--c-surface);border:1px solid var(--t2-line);border-radius:20px;box-shadow:var(--t2-shadow);padding:28px 30px!important}
+#home-paths-grid .drop-zone{border:0!important;background:transparent;padding:6px 0!important}
+#home-paths-grid .drop-zone-title{font-size:17px;font-weight:600;color:var(--c-primary)}
+#home-paths-grid .drop-zone-sub{font-size:14px;color:var(--t2-muted)}
+#home-paths-grid .card-title{font-size:15px;font-weight:600}
+#home-paths-grid>div:has(>.btn-secondary){justify-content:center;flex-wrap:wrap;gap:6px}
+#home-paths-grid .btn-secondary{flex:0 1 auto!important;min-width:0!important;min-height:44px;border-radius:12px;background:transparent;border:0;color:var(--c-primary);font-weight:600;font-size:15px}
+#home-paths-grid .btn-secondary:hover{background:var(--t2-mint)}
+.home-trust-strip{max-width:640px;margin:14px auto!important;justify-content:center}
+.home-preview-row{max-width:640px;margin:10px auto!important}
+
+/* ───────── Dashboard ───────── */
+.dashboard-sample-banner-card{background:var(--t2-mint)!important;border:0!important;border-radius:14px!important;padding:8px 14px!important}
+.dashboard-sample-banner-card>div{color:var(--c-primary)!important;font-weight:500}
+.db-kpi-strip{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.kpi-card{background:var(--c-surface);border:1px solid var(--t2-line)!important;border-top:1px solid var(--t2-line)!important;border-radius:14px;padding:16px 18px;box-shadow:none}
+.kpi-card::before,.kpi-card::after{display:none!important}
+.kpi-label{font-size:13px;font-weight:400;text-transform:none;letter-spacing:0;color:var(--t2-muted);margin-bottom:4px}
+.kpi-val{font-size:30px;font-weight:700;letter-spacing:-.02em;line-height:1.15}
+.kpi-sub{font-size:13px;color:var(--t2-muted)}
+.db-tabs{border-bottom:1px solid var(--t2-line);gap:0}
+.db-tab{min-height:44px;padding:0 4px;margin-right:22px;font-size:15px;font-weight:500;color:var(--t2-muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+.db-tab.active{color:var(--c-primary);font-weight:600;border-bottom-color:var(--c-primary)}
+.filter-bar{background:transparent;border:0;padding:0;gap:8px}
+.filter-btn{min-height:36px;padding:0 16px;border-radius:18px;font-size:14px;font-weight:500;background:var(--c-surface);color:var(--t2-ink);border:1px solid var(--t2-line)}
+.filter-btn.active{background:var(--c-primary);color:#fff;border-color:var(--c-primary);font-weight:600}
+.filter-btn:hover:not(.active){background:var(--t2-mint);color:var(--c-primary);border-color:var(--c-primary)}
+.filter-bar input{min-height:40px;border-radius:10px;background:var(--c-surface);border-color:var(--t2-line)}
+.card,.chart-container,.student-card{background:var(--c-surface);border:1px solid var(--t2-line);border-radius:14px;box-shadow:none}
+.student-card{padding:16px 18px}
+.student-card:hover{box-shadow:0 2px 4px rgba(15,32,65,.06),0 12px 28px rgba(15,32,65,.10);transform:none}
+.sc-name{font-size:15px;font-weight:600}
+.sc-avg{font-size:24px;font-weight:700;letter-spacing:-.02em}
+.btn{border-radius:12px;font-weight:600}
+.btn-primary{background:var(--c-primary);border-color:var(--c-primary)}
+h1,h2,h3,.panel-title{letter-spacing:-.015em}
+
+/* ───────── Footer: navy bar ───────── */
+#footer{height:40px;background:var(--t2-navy);border-top:0;margin:0}
+#studinpro-ticker{background:transparent;color:#c9d3e6;font-size:13px;padding:0 10px 0 130px;height:40px}
+#studinpro-ticker:hover,#studinpro-ticker:focus-visible{background:rgba(255,255,255,.06)}
+#studinpro-ticker-badge{bottom:8px;background:var(--t2-accent);color:var(--t2-navy)}
+
+/* ───────── Careers (Explore) ───────── */
+body.explore-active #topbar{display:flex!important}
+body.explore-active #app-shell-body{display:none!important}
+body.explore-active #footer{display:flex!important;position:fixed;left:0;right:0;bottom:0;z-index:950}
+#panel-explore{top:58px;bottom:40px;padding:0;background:var(--c-bg)}
+#panel-explore .explore-shell2{padding:0}
+#panel-explore .explore-shell,#panel-explore .explore-shell2{max-width:none;margin:0;gap:0}
+#panel-explore .explore-subtabs{display:none}   /* Career path | Courses: the top-bar Careers tab opens the explorer; Courses stays reachable below */
+#panel-explore .explore-subtabs.t2-keep{display:flex}
+#panel-explore .pathx-shell{grid-template-columns:240px minmax(0,1fr) 288px;gap:0;align-items:stretch;min-height:100%}
+#panel-explore .pathx-rail,#panel-explore .pathx-colleges{position:static;border:0;border-radius:0;background:var(--t2-rail);padding:20px;gap:12px}
+#panel-explore .pathx-rail{border-right:1px solid var(--t2-line)}
+#panel-explore .pathx-colleges{border-left:1px solid var(--t2-line)}
+#panel-explore .pathx-main{gap:0}
+#panel-explore .pathx-strip{border-radius:0;padding:26px 36px;background:var(--t2-hero)}
+#panel-explore .pathx-body{padding:28px 36px 36px}
+#panel-explore .pathx-title{font-size:30px;font-weight:700;letter-spacing:-.02em}
+#panel-explore .pathx-opt{border:1px solid var(--t2-line);border-radius:14px;background:var(--c-surface);padding:14px 18px}
+#panel-explore .pathx-opt:hover,#panel-explore .pathx-opt:focus-visible{border-color:var(--c-primary);box-shadow:none}
+#panel-explore .pathx-opt[aria-pressed="true"],#panel-explore .pathx-opt.on,#panel-explore .pathx-opt-on{border:2px solid var(--c-primary);background:var(--t2-mint)}
+#panel-explore .pathx-opt-t{font-weight:600}
+#panel-explore .pathx-go{background:#fff;color:var(--c-primary);font-weight:700;border-radius:10px}
+#panel-explore .pathx-facts{background:var(--c-surface);border:1px solid var(--t2-line);border-radius:14px;padding:6px 0}
+#panel-explore .pathx-rung{border-radius:999px;background:var(--t2-mint);color:var(--c-primary)}
+#panel-explore .pathx-rung-on{background:var(--c-primary);color:#fff}
+#panel-explore .pathx-step-now::before{border-color:var(--c-primary)}
+#panel-explore .pathx-h{font-size:12px}
+@media (max-width:1100px){#panel-explore .pathx-shell{grid-template-columns:200px minmax(0,1fr)}#panel-explore .pathx-colleges{grid-column:1/-1;border-left:0;border-top:1px solid var(--t2-line)}}
+
+/* ---- Narrow screens: keep tabs, language, theme switch and Help reachable ---- */
+@media (max-width:900px){
+  #topbar{padding:0 12px;gap:8px}
+  #topbar #env-badge,#topbar #country-select,#topbar #session-name-badge{display:none!important}
+  #topbar #i18n-selector{margin-right:0!important}
+}
+@media (max-width:640px){
+  #topbar .logo{font-size:0;gap:0;flex:0 0 auto}
+  #topbar .logo img{width:30px;height:30px}
+  #topbar .studin-tabs{margin-left:0}
+  #topbar #i18n-selector{flex:0 0 60px;width:60px}#topbar #language-select{width:60px;max-width:60px;padding:4px 2px!important;text-overflow:ellipsis}#topbar{gap:6px}#topbar #theme-toggle{flex:0 0 auto}#topbar .studin-tabs .studin-tab{padding-left:10px;padding-right:10px}
+  #stepper{padding:0 10px}
+}
+
+/* ---- Minimal Home (mockup): two-line promise, one upload card, one link. Hidden items stay in the DOM and keep working. ---- */
+#panel-home>div:first-child [data-action="toggleTrust"],#panel-home>div:first-child #trust-detail,
+#panel-home>div:first-child [data-i18n="home_hero_descriptor"],#panel-home>div:first-child [data-i18n="home_hero_sub"],
+#home-paths-grid .card-title,#home-paths-grid [data-i18n="home_upload_sub"],
+#home-paths-grid [data-action="goStep"][data-arg="setup"],.home-trust-strip,.home-preview-row{display:none!important}
+#panel-home h1[data-i18n="home_hero_title"]{font-size:clamp(28px,3.4vw,46px)!important;line-height:1.12;font-weight:800;margin:0!important}
+#panel-home h1 .t2-dim{color:rgba(255,255,255,.62)}
+#panel-home>div:first-child{min-height:270px;display:flex;align-items:flex-start;justify-content:center;padding-top:56px!important}
+#home-paths-grid{margin-top:-86px!important}
+#home-drop-zone{border:0!important;background:transparent!important;padding:22px 24px 8px!important;display:flex;flex-direction:column;align-items:center;gap:14px}
+#home-drop-zone .drop-zone-icon{font-size:0!important;margin:0!important}
+#home-drop-zone .drop-zone-icon>svg:not(.t2-grid){display:none}
+#home-drop-zone .t2-grid{width:116px;height:80px}
+#home-drop-zone .drop-zone-title{order:2;background:var(--c-primary);color:#fff!important;font-size:17px;font-weight:700;padding:15px 36px;border-radius:12px;margin:0}
+#home-drop-zone .drop-zone-sub{order:3;font-size:15px;color:var(--t2-muted)}
+#home-paths-grid>div:nth-child(2){margin-top:30px!important}
+#home-paths-grid>div:nth-child(2) .btn{background:transparent!important;border:0!important;box-shadow:none!important;font-size:17px;font-weight:700}
+
+/* Home has no step row (nothing to step through yet) */
+:root:has(#panel-home.active){--stepper-h:0px;--content-top:58px}
+:root:has(#panel-home.active) #stepper{display:none!important}
+#home-paths-grid>div:nth-child(2) .btn svg{display:none}
+@media (max-width:440px){
+  #topbar{padding:0 8px;gap:4px}
+  #topbar .studin-tabs .studin-tab{padding-left:8px;padding-right:8px;font-size:13px}
+  #topbar #i18n-selector,#topbar #language-select{flex-basis:54px;width:54px;max-width:54px}
+  #topbar .t2-help-btn{padding-left:4px;padding-right:4px}
+}
+
+/* Mockup footer credit and Home empty state */
+#footer{position:relative}
+#t2-credit{position:absolute;left:0;right:0;top:0;bottom:0;display:flex;align-items:center;justify-content:center;color:#c9d3e6;font-size:13px;pointer-events:none}
+#studinpro-ticker{position:relative;z-index:1}
+.t2-empty{padding:4px 18px;color:var(--t2-muted);font-size:14px;line-height:1.5}
+@media (max-width:900px){#t2-credit{display:none}}
+#studinpro-ticker-scroll{display:none!important}
+
+/* ---- Pack teachers (body.tp-open) on narrow screens: bottom tab bar, no top/bottom roll-on strips. Free Excel users keep the desktop layout at every width. ---- */
+#t2-bar,#t2-backdrop{display:none}
+@media (max-width:768px){
+  body.tp-open{--t2-bar-h:60px}
+  body.tp-open #topbar .t2-help-btn{display:none!important}
+  body.tp-open #topbar .t2-help{display:contents}
+  body.tp-open #footer{display:none!important}
+  body.tp-open .step-item span:not(.tp-navdot){display:inline!important;font-size:12px;font-weight:600}
+  body.tp-open .step-item{gap:4px}
+  body.tp-open #app-shell-body{height:auto!important;padding-block-end:calc(var(--t2-bar-h) + 16px)!important}
+  body.tp-open #shell-panel-start,body.tp-open #shell-panel-end{height:0!important;visibility:hidden;border:0}
+  body.tp-open .shell-panel-toggle{display:none!important}
+  body.tp-open #t2-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.4);z-index:510}
+  html.t2-sheet-open #t2-backdrop,html.t2-explore #t2-backdrop{display:block}
+  html.t2-explore body.tp-open #shell-panel-start{position:fixed!important;left:0;right:0;top:auto;bottom:var(--t2-bar-h);width:auto!important;height:auto!important;max-height:72vh;overflow:auto;visibility:visible!important;z-index:520;background:var(--c-surface,#fff);border-radius:16px 16px 0 0;box-shadow:0 -8px 28px rgba(0,0,0,.18);padding:8px 12px 12px;transform:none!important}
+  html.t2-explore body.tp-open #shell-panel-start *{visibility:visible}
+  html.t2-explore body.tp-open #shell-panel-start .shell-panel-content,html.t2-explore body.tp-open #shell-rail-start{display:block!important;opacity:1!important;visibility:visible!important;height:auto!important}
+  html.t2-explore body.tp-open #shell-panel-start .shell-panel-title,html.t2-explore body.tp-open #shell-panel-start .shell-panel-toggle{display:none!important}
+  body.tp-subject .bucket-row[data-arg=export],body.tp-subject .bucket-row[data-arg=smartplan],body.tp-subject .bucket-row[data-arg=scholarship]{display:none!important}
+  body.tp-open #t2-bar{position:fixed;left:0;right:0;bottom:0;height:var(--t2-bar-h);z-index:530;display:flex;background:var(--c-surface,#fff);border-top:1px solid var(--t2-line,#e3e6ea);padding-bottom:env(safe-area-inset-bottom)}
+  #t2-bar button{flex:1;min-width:0;background:none;border:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font:600 11px Inter,system-ui,sans-serif;color:var(--t2-muted,#6a7783);cursor:pointer}
+  #t2-bar button svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  #t2-bar button.on{color:var(--c-primary)}
+  #t2-bar button:focus-visible{outline:2px solid var(--c-primary);outline-offset:-4px}
+  body.tp-open .t2-help-menu{position:fixed!important;left:0!important;right:0!important;bottom:var(--t2-bar-h)!important;top:auto!important;width:auto!important;border-radius:18px 18px 0 0!important;z-index:540;box-shadow:0 -8px 30px rgba(0,0,0,.25)!important;padding:8px 12px!important}
+  body.tp-open .t2-help-menu .t2-help-item{padding:14px 8px!important;font-size:15px}
+  body.tp-open #sw-update-banner{bottom:var(--t2-bar-h)!important}
+  body.tp-open #toast-wrap{bottom:calc(var(--t2-bar-h) + 12px)!important;inset-inline-end:12px!important}
+}
+/* Careers (free app) on narrow screens: one column so nothing is cut off */
+@media (max-width:768px){
+  #panel-explore .pathx-shell{grid-template-columns:minmax(0,1fr)!important}
+  #panel-explore .pathx-rail{grid-column:1/-1;border-right:0;border-bottom:1px solid var(--t2-line)}
+  #panel-explore .pathx-strip{padding:20px 16px}#panel-explore .pathx-body{padding:18px 16px 28px}
+  #panel-explore .pathx-title{font-size:24px}
+  /* Run Analysis: full width under the file row */
+  #btn-home-run-analysis{width:100%;justify-content:center;font-size:16px;padding:14px!important;margin-top:12px!important}
+}
+
+/* A teacher working in a pack has no use for Careers */
+body.tp-open #topbar .studin-tabs{display:none!important}
