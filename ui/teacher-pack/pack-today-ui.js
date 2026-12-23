@@ -16,7 +16,7 @@ export const TODAY_CSS = `
 const niceDate = iso => new Intl.DateTimeFormat(document.documentElement.lang || 'en', { weekday: 'long', day: 'numeric', month: 'short' }).format(new Date(iso + 'T00:00:00'));
 
 export function todayHtml(tp) {
-  const st = tp.state, d = todayStr(), plan = todayPlan(st.payload, d);
+  const st = tp.state, d = todayStr(), plan = todayPlan(st.payload, d), nowT = new Date().toTimeString().slice(0, 5); let glowed = false;
   if (!plan) return '';
   const head = `<h3>${esc(srT('tp_day_title'))} · ${esc(niceDate(d))}</h3>`;
   const note = plan.status === 'holiday' ? srT('tp_day_holiday', { n: plan.name }) : plan.status === 'weekly_off' ? srT('tp_day_off') : plan.status === 'noschool' ? srT('tp_day_noschool') : plan.status === 'half' ? srT('tp_day_half') : '';
@@ -33,7 +33,8 @@ export function todayHtml(tp) {
       if (j < 0) return `<div class="tp-dr">${time}${label}<span></span></div>`;
       const h = getHeader(st, j, d, r.period), mine = h && h.sub === l.subject_id, s = mine ? periodSummary(st, j, d, r.period) : null;
       const chip = !mine ? `<span class="tp-dc">${esc(srT('tp_day_take'))}</span>` : s.unmarked === 0 ? `<span class="tp-dc">✓ ${esc(srT('tp_day_done', { p: s.P, a: s.A }))}</span>` : `<span class="tp-dc tp-dn">${esc(srT('tp_day_left', { n: s.unmarked }))}</span>`;
-      return `<button type="button" class="tp-dr" data-tp="att-go" data-i="${j}" data-p="${r.period}" data-sub="${l.subject_id}">${time}${label}${chip}</button>`;
+      const glow = !glowed && r.end > nowT && !(mine && s.unmarked === 0); if (glow) glowed = true;
+      return `<button type="button" class="tp-dr${glow ? ' tp-now' : ''}" data-tp="att-go" data-i="${j}" data-p="${r.period}" data-sub="${l.subject_id}">${time}${label}${chip}</button>`;
     }).join('');
   }).join('');
   return `<div class="card tp-day">${head}${note ? `<div class="tp-hint">${esc(note)}</div>` : ''}${rows}</div>`;

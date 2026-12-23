@@ -18,13 +18,13 @@ function setTest(tp, mode, id) { if (mode === 'tests') tp.test = id; else (tp.po
 /** Which steps she actually sees: a step with a single choice is skipped. */
 function visible(tp, mode, h) {
   const p = tp.state.payload, sec = p.sections[tp.sec] || p.sections[0];
-  return STEPS.filter(s => s === 'class' ? p.sections.length > 1 : s === 'subject' ? subsOf(mode, sec, h).length > 1 : sec.tests.length > 1);
+  return STEPS.filter(s => s === 'class' ? p.sections.length > 1 && !tp.inClass : s === 'subject' ? subsOf(mode, sec, h).length > 1 : sec.tests.length > 1);
 }
 
 /** Moves forward over every step that has only one choice, choosing it for her. */
 function settle(tp, mode, h) {
   const p = tp.state.payload; let step = tp.fl[mode];
-  if (step === 'class' && p.sections.length < 2) { h.selectSection(0); step = 'subject'; }
+  if (step === 'class' && (p.sections.length < 2 || tp.inClass)) { if (!tp.inClass) h.selectSection(0); step = 'subject'; }
   const sec = p.sections[tp.sec];
   if (step === 'subject') { const ch = subsOf(mode, sec, h); if (ch.length < 2) { setSub(tp, mode, ch[0]?.id ?? null); step = 'test'; } }
   if (step === 'test' && sec.tests.length < 2) { setTest(tp, mode, sec.tests[0]?.id ?? null); step = 'work'; }

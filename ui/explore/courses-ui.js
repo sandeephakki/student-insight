@@ -75,7 +75,7 @@ function drill() {
     const base = dim === 'stage' ? { ...f, field: '', lvl: '' } : dim === 'field' ? { ...f, lvl: '' } : f;     // a step counts only what the earlier steps chose
     const cnt = facetCounts(S.index, base, dim, vals);
     const kids = vals.filter((v) => cnt[v] > 0 || v === cur).map((v) => chip(t(pre + v), cnt[v], v === cur, () => { f[dim] = v === cur ? '' : v; if (dim === 'stage') { f.field = ''; f.lvl = ''; } if (dim === 'field') f.lvl = ''; render(false); }));
-    return el('div', { class: 'cr-step' }, el('p', { class: 'explore-lbl' }, n + '. ' + t(titleKey)), el('div', { class: 'cr-chips' }, ...kids));
+    return el('div', { class: 'cr-step' + (cur ? '' : ' cr-next') }, el('p', { class: 'explore-lbl' }, n + '. ' + t(titleKey)), el('div', { class: 'cr-chips' }, ...kids));
   };
   rows.push(step(1, 'find_step_stage', 'stage', STAGES, 'stage_', f.stage));
   if (f.stage) rows.push(step(2, 'find_step_field', 'field', FIELDS, 'field_', f.field));
@@ -111,7 +111,9 @@ export function applyIds(ids, label) {
   const chip = S.host.querySelector('#cr-ids'); chip.replaceChildren();
   const b = el('button', { type: 'button', class: 'btn btn-secondary btn-sm' }, t('courses_ids_clear'));
   b.addEventListener('click', () => { S.filters.ids = null; chip.replaceChildren(); render(false); });
-  chip.append(el('span', { class: 'explore-note' }, t('courses_ids_chip', { n: ids.length, label }) + ' '), b);
+  const back = el('button', { type: 'button', class: 'btn btn-primary btn-sm cr-back' }, '\u2190 ' + t('courses_back_path'));
+  back.addEventListener('click', () => document.dispatchEvent(new CustomEvent('explore:path')));
+  chip.append(back, el('span', { class: 'explore-note' }, t('courses_ids_chip', { n: ids.length, label }) + ' '), b);
   render(false);
 }
 // Called when the app language changes: jump the state filter to the language's home state.

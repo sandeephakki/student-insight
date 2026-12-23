@@ -143,9 +143,41 @@ const getRecentFiles = port('getRecentFiles');
   function isMobileViewport(){
     return typeof window !== "undefined" && window.innerWidth <= 768;
   }
+  // narrow screens, Setup wizard: the Features sheet has nothing usable there (every item is locked
+  // until setup is finished), so the strip is greyed out and does not open; it says what to do instead.
+  function featuresLocked(){
+    return isMobileViewport() && typeof APP !== "undefined" && APP.currentStep === "setup";
+  }
+  function updateFeaturesLock(){
+    const locked = featuresLocked();
+    document.body.classList.toggle("shell-features-locked", locked);
+    const btn = document.getElementById("shell-panel-start-toggle");
+    if(btn){
+      if(locked) btn.setAttribute("data-lock-hint", srT("shell_features_locked"));
+      else btn.removeAttribute("data-lock-hint");
+      btn.setAttribute("aria-disabled", locked ? "true" : "false");
+    }
+    if(locked && !getState().start.collapsed){
+      getState().start.collapsed = true;
+      syncPanelDOM("start");
+      applyWidth("start");
+    }
+  }
+  window.updateFeaturesLock = updateFeaturesLock;
+  window.addEventListener("resize", updateFeaturesLock);
   function vsShellToggle(side){
+    if(side === "start" && featuresLocked()) return;
     const s = getState()[side];
     s.collapsed = !s.collapsed;
+    // narrow screens: only ONE sheet may be open, so the top and bottom sheets never overlap
+    if(isMobileViewport() && !s.collapsed){
+      const other = side === "start" ? "end" : "start";
+      if(!getState()[other].collapsed){
+        getState()[other].collapsed = true;
+        syncPanelDOM(other);
+        applyWidth(other);
+      }
+    }
     syncPanelDOM(side);
     applyWidth(side);
   }
@@ -470,6 +502,11 @@ const getRecentFiles = port('getRecentFiles');
 
   function renderShellLeftRail(step){
     if(typeof srT !== "function" || typeof APP === "undefined"){ return; } // guards early boot ordering
+    // Teacher Pack pages: my classes in the left panel (title swapped back for every other page).
+    const ttl = document.querySelector("#shell-panel-start .shell-panel-title");
+    const pk = step === "marks" && document.body.classList.contains("tp-open") && typeof globalThis.__studinPackRail === "function";
+    if(ttl){ if(pk){ ttl.textContent = srT("tpn_my_classes"); ttl.dataset.tpSwapped = "1"; } else if(ttl.dataset.tpSwapped){ ttl.textContent = srT("shell_rail_features_title"); delete ttl.dataset.tpSwapped; } }
+    if(pk){ setLeftRail(globalThis.__studinPackRail("left")); return; }
     const contextSteps = { setup:1, ai:1, dashboard:1, export:1, scholarship:1 };
     if(!contextSteps[step]){
       // ui-prompt-template.md item 3: Home gets a light "what this app
@@ -672,6 +709,7 @@ const getRecentFiles = port('getRecentFiles');
 
   function renderShellRightRail(step){
     if(typeof srT !== "function" || typeof APP === "undefined"){ return; }
+    if(step === "marks" && document.body.classList.contains("tp-open") && typeof globalThis.__studinPackRail === "function"){ setRightRail(globalThis.__studinPackRail("right")); return; }
     let html = "";
     if(step === "home"){
       // Bullet rows replaced with the marketing video list (see

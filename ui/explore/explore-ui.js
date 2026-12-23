@@ -59,6 +59,7 @@ function subTabs() {
       try { await showTab('courses'); const m = await import('./courses-ui.js'); m.applyIds(ev.detail.ids, ev.detail.label); } catch (e) { console.error('Open courses failed:', e); }
     });
   }
+  if (!subTabs.wiredBack) { subTabs.wiredBack = true; document.addEventListener('explore:path', () => showTab('path')); }
   return h('div', { class: 'explore-subtabs', role: 'tablist', 'aria-label': t('explore_sub_aria') }, ...btns);
 }
 function buildNewsDom() {

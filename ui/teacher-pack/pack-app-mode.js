@@ -9,7 +9,7 @@ import { openPackEx, sealPack } from '../../core/pack-crypto.js';
 import { clearDraft } from '../../dal/teacher-pack/draft-store.js';
 import { getInstalled, putInstalled, patchInstalled, clearInstalled, isPackBrowser } from '../../dal/teacher-pack/installed-store.js';
 import * as L from '../../bal/teacher-pack/pack-lock.js';
-import { modal, ask, askPassword, openPackBytes, openPackFile, savePack } from './pack-ui.js';
+import { modal, ask, askPassword, openPackBytes, openPackFile, savePack, exitDemo } from './pack-ui.js';
 import { openReport } from './pack-report-ui.js';
 import { openBriefing } from './pack-briefing-ui.js';
 import { openNotes } from './pack-notes-ui.js';
@@ -243,6 +243,7 @@ function openOther() {
 }
 function wifiHelp() { const m = modal(`<h3>${esc(srT('tpa_menu_wifi'))}</h3><p>${esc(srT('tp_wifi_hint'))}</p><div class="tp-act"><button class="tp-btn tp-primary" id="tpa-wok">${esc(srT('tpa_ok'))}</button></div>`); m.ov.querySelector('#tpa-wok').onclick = () => m.close(); }
 export function act(k) {
+  if (k === 'exit') return exitDemo();
   if (k === 'save') return savePack(false);
   if (k === 'send') return savePack(true);
   if (k === 'wifi') return wifiHelp();
@@ -253,4 +254,6 @@ export function act(k) {
   if (k === 'lock') return lockSettings();
   if (k === 'remove') return removePack();
 }
+/** Any open pack (not only an installed pack phone) uses the same More menu actions. */
+export function bindAct(f) { importFile = importFile || f; window.__studinPackAct = act; }
 export { isPackBrowser };

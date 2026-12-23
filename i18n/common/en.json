@@ -942,5 +942,18 @@
   "ptn_err_topic": "Pick topics from the list.",
   "ptn_err_text": "The note is too long or has odd characters.",
   "ptn_err_follow": "The follow up date cannot be before the meeting.",
-  "ptn_err_unknown": "That note no longer exists."
+  "ptn_err_unknown": "That note no longer exists.",
+  "tpn_home_title": "Today",
+  "tpn_my_classes": "My classes",
+  "tpn_back_home": "Back to Home",
+  "tpn_seg_att": "Attendance",
+  "tpn_seg_marks": "Marks",
+  "tpn_seg_portion": "Portion",
+  "tpn_tile_links": "Attendance · Marks · Portion · Analysis",
+  "tpn_exit_demo": "Exit demo",
+  "tp_tab_home": "Home",
+  "bucket_subject_tip": "Tip: pick another subject from the list to compare. Below, every test of this subject is compared across the class.",
+  "bucket_class_tip": "Tip: switch between Tiles and List to see every student ranked. Tap a student to open their page.",
+  "bucket_student_tip": "Tip: read the summary first. Open a section below only when you need the detail.",
+  "shell_features_locked": "Finish setup, or tap Home"
 }

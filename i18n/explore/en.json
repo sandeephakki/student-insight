@@ -1,6 +1,6 @@
 {
   "_meta": "English only for now. Lazy-loaded by ui/explore/explore-ui.js and merged into the English fallback table. Other languages are translated later (see HANDOVER.md).",
-  "explore_title": "Explore",
+  "explore_title": "Career Explorer",
   "explore_intro": "Official links to education news, deadlines and exams. StudIn only points to the official site: nothing is shown inside StudIn, and your choices stay on this device.",
   "explore_picker_title": "Choose what you want to see",
   "explore_picker_lang": "Language",
@@ -148,5 +148,6 @@
   "path_none_match": "No colleges match these choices.",
   "path_college_site": "Visit site",
   "path_load_failed": "The career map could not load.",
-  "path_type": "Type"
+  "path_type": "Type",
+  "courses_back_path": "Back to the career path"
 }

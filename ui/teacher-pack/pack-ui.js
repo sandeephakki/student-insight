@@ -15,6 +15,7 @@ import { attendanceData } from '../../bal/teacher-pack/pack-attendance.js';
 import { portionHtml, poClick, PO_CSS } from './pack-portion-ui.js';
 import { flowStart, flowHtml, flowClick, trailHtml, FLOW_CSS } from './pack-flow-ui.js';
 import { todayHtml, TODAY_CSS } from './pack-today-ui.js';
+import { homeHtml, classHeadHtml, railLeft, railRight, HOME_CSS, RAIL_CSS } from './pack-home-ui.js';
 import { createState, diffKeys, sectionLabel, isClassTeacher, canEditMarks, getCell, getExtra, showCell, setMark, setAttendance, progress, packFileName, toWorkbookRows, toPayload } from '../../bal/teacher-pack/pack-model.js';
 
 const $ = id => document.getElementById(id);
@@ -76,7 +77,7 @@ function injectCss() {
   .tp-empty{padding:18px 14px;color:var(--c-text2,#6c6c71)}
   .step-item.tp-dirty .tp-navdot{display:inline-block}
   .tp-navdot{display:none;width:8px;height:8px;border-radius:50%;background:var(--c-warn,#c77700)}
-  @media (max-width:520px){.tp-step{flex-wrap:wrap}.tp-step .tp-lab{flex:1 1 calc(100% - 40px)}.tp-pills{flex:1 1 100%}.tp-r.tp-open{grid-template-columns:minmax(0,1fr) auto}.tp-r.tp-open .tp-name{grid-column:1/-1}.tp-r.tp-open .tp-rb{grid-column:2}.tp-r.tp-open input.tp-in{grid-column:1}}` + ATT_CSS + PO_CSS + FLOW_CSS + TODAY_CSS;
+  @media (max-width:520px){.tp-step{flex-wrap:wrap}.tp-step .tp-lab{flex:1 1 calc(100% - 40px)}.tp-pills{flex:1 1 100%}.tp-r.tp-open{grid-template-columns:minmax(0,1fr) auto}.tp-r.tp-open .tp-name{grid-column:1/-1}.tp-r.tp-open .tp-rb{grid-column:2}.tp-r.tp-open input.tp-in{grid-column:1}}` + ATT_CSS + PO_CSS + FLOW_CSS + TODAY_CSS + HOME_CSS + RAIL_CSS;
   document.head.appendChild(s);
 }
 
@@ -168,10 +169,11 @@ async function enterPack(bytes, pw, { importFile, demo, fileName, restore }) {
   const opened = await openPackEx(pw, bytes), state = createState(opened.obj);
   if (!demo && !(await claimPack(state.payload.pack_id))) { toast(srT('tp_open_elsewhere'), 'warn'); return false; }
   if (restore) { state.changes = restore.changes || 0; state.dirty = state.changes > 0; }
-  APP.teacherPack = { state, password: pw, kit: opened.kit, fileName, importFile, demo: !!demo, sec: 0, sub: null, test: null, view: 'tests', editing: null, touched: new Set(restore?.touched || []) };
+  APP.teacherPack = { state, password: pw, kit: opened.kit, fileName, importFile, demo: !!demo, sec: 0, sub: null, test: null, view: 'home', inClass: false, editing: null, touched: new Set(restore?.touched || []) };
   selectSection(0);
   if (!demo) { hookLifecycle(); if (!restore) { await offerResume(APP.teacherPack); await offerRemoveOldYears(APP.teacherPack); } }
   document.body.classList.add('tp-open'); document.body.classList.toggle('tp-demo', !!demo);
+  import('./pack-app-mode.js').then(m => m.bindAct(importFile)).catch(() => {});   // the More menu works for every open pack
   goStep('marks'); return true;
 }
 /** Pack app mode unlock: opens this phone's copy with the password the lock released. Throws when the copy cannot be opened. */
@@ -207,6 +209,37 @@ function selectSection(i) {
 
 const FH = { choicesFor, selectSection };
 
+/** Home -> a class: opens its page on Attendance, with Marks and Portion starting at their first question. */
+function openClass(i) {
+  const tp = APP.teacherPack; selectSection(i); tp.inClass = true; tp.view = 'today'; tp.editing = null;
+  flowStart(tp, 'tests', FH); flowStart(tp, 'portion', FH);
+}
+/** Desktop side panels (the shell's left and right rails) show my classes and today's periods while a pack page is open. */
+function paintRails() {
+  if (!APP.teacherPack || !document.getElementById('panel-marks')?.classList.contains('active')) return;
+  import('../../core/vs-shell.js').then(m => {
+    m.renderShellLeftRail('marks'); m.renderShellRightRail('marks'); wireRails();
+    // Once per opened pack: wide screens open both panels (classes left, today right); narrower screens keep them closed so the page has room.
+    if (!APP.teacherPack._railSet) {
+      APP.teacherPack._railSet = true; const wide = window.innerWidth >= 1100;
+      for (const side of ['start', 'end']) { const st = APP.shellState?.[side]; if (st && st.collapsed === wide) m.vsShellToggle(side); }
+    }
+  }).catch(() => {});
+}
+function wireRails() {
+  for (const id of ['shell-rail-start', 'shell-rail-end']) {
+    const el = $(id); if (!el || el._tpRail) continue; el._tpRail = true;
+    el.addEventListener('click', e => {
+      const b = e.target.closest('.tp-rail [data-tp]'), panel = $('panel-marks'); if (!b || !panel || !APP.teacherPack) return;
+      const f = document.createElement('button'); Object.entries(b.dataset).forEach(([k, v]) => { f.dataset[k] = v; }); f.hidden = true; panel.append(f); f.click(); f.remove(); // the same handler as a tap on the page
+    });
+  }
+}
+globalThis.__studinPackRail = side => { const tp = APP.teacherPack; return !tp ? '' : side === 'left' ? railLeft(tp) : railRight(tp); };
+
+/** Leaves a demo pack and goes back to the free app's first screen. */
+export function exitDemo() { closePack(); goStep('home'); }
+
 /** Called by goStep('marks'). */
 export function renderMarksPage() {
   injectCss();
@@ -220,23 +253,29 @@ export function renderMarksPage() {
   const admin = !tp.demo && p.ledger?.ingested_upto ? esc(srT('tp_admin_upto', { n: p.ledger.ingested_upto })) : '';
   const strip = `<div class="tp-thin"><div class="tp-who2">${esc(p.teacher?.name || '')}${sub || admin ? `<small>${[sub, admin].filter(Boolean).join(' · ')}</small>` : ''}</div><button class="tp-sv" data-tp="save">${esc(srT('tp_save'))}</button><span class="tp-state${dirty ? ' tp-dirty' : ''}" id="tp-state">${esc(tp.demo ? srT('tp_demo_badge') : stateText(tp, dirty, st))}</span></div>`;
   let body;
-  if (tp.view === 'today') {
+  const head = tp.inClass && tp.view !== 'home' ? classHeadHtml(tp, sec) : '';
+  if (tp.view === 'home') {
+    body = homeHtml(tp);
+  } else if (tp.view === 'today' && tp.inClass) {
+    body = head + attendanceHtml(tp, sec, { noClass: true });
+  } else if (tp.view === 'today') {
     const lines = [];
     for (const t of sec.tests) for (const c of ch) { if (c.id === ATT) continue; const pr = progress(st, tp.sec, t.id, c.id); lines.push(`<div class="tp-pl"><span>${esc(c.name)} · ${esc(t.name)}</span><b>${esc(srT('tp_today_progress', { done: pr.done, total: pr.total }))}</b><i class="tp-bar"><u style="width:${pr.total ? Math.round(100 * pr.done / pr.total) : 0}%"></u></i></div>`); }
     body = todayHtml(tp) + attendanceHtml(tp, sec) + `<div class="card"><h3>${esc(srT('tp_today_portion'))} · ${esc(sectionLabel(sec))}</h3>${lines.join('') || `<div class="tp-empty">${esc(srT('tp_no_tests'))}</div>`}</div>`;
   } else if (tp.view === 'portion') {
-    body = portionHtml(tp, sec, FH);
+    body = head + portionHtml(tp, sec, FH);
   } else {
     const max = !att && test ? test.max[String(tp.sub)] : null;
     const pr = !att && test && tp.sub !== null ? progress(st, tp.sec, test.id, tp.sub) : null;
     const rows = !test ? `<div class="tp-empty">${esc(srT('tp_no_tests'))}</div>` : !ch.length ? `<div class="tp-empty">${esc(srT('tp_no_subjects'))}</div>` : sec.students.map(s => rowHtml(tp, sec, test, s, att)).join('');
-    body = flowHtml(tp, 'tests', FH) || `${trailHtml(tp, 'tests', FH)}<div class="card tp-gridcard" style="margin-top:8px">
+    body = head + (flowHtml(tp, 'tests', FH) || `${trailHtml(tp, 'tests', FH)}<div class="card tp-gridcard" style="margin-top:8px">
       <div class="tp-gh"><h3>${esc(!test ? '' : att ? srT('tp_title_att', { test: test.name }) : srT('tp_title_marks', { subject: ch.find(c => c.id === tp.sub)?.name || '', test: test.name, max }))}</h3>${pr ? `<span class="tp-prog" id="tp-prog">${esc(srT('tp_entered', { done: pr.done, total: pr.total }))}</span>` : ''}</div>
       ${test && ch.length ? `<div class="tp-hint">${esc(srT(att ? 'tp_hint_att' : 'tp_hint'))}</div>` : ''}
-      <div id="tp-rows">${rows}</div></div>`;
+      <div id="tp-rows">${rows}</div></div>`);
   }
   panel.innerHTML = `<div class="tp-page">${strip}${body}</div>`;
   document.querySelector('.step-item[data-step="marks"]')?.classList.toggle('tp-dirty', dirty);
+  paintRails();
   const open = panel.querySelector('.tp-r.tp-open input,.tp-r.tp-open textarea'); if (open) { open.focus(); if (open.select && open.tagName === 'INPUT') open.select(); }
 }
 
@@ -244,6 +283,7 @@ export function renderMarksPage() {
 export function packTab(k) {
   const tp = APP.teacherPack; if (!tp) return;
   if (k === 'analysis') { commitRow($('panel-marks')); return seeAnalysis($('panel-marks')); }
+  if (k === 'home') { tp.view = 'home'; tp.inClass = false; tp.editing = null; if (!document.getElementById('panel-marks')?.classList.contains('active')) goStep('marks'); else renderMarksPage(); return; }
   if (k === 'today' || k === 'portion' || k === 'tests') {
     const active = document.getElementById('panel-marks')?.classList.contains('active');
     if (active && k !== 'today' && (tp.view || 'tests') === k) flowStart(tp, k, FH); // tapping the open tab again goes back to its first question
@@ -341,6 +381,11 @@ function wire(panel) {
     if (k === 'no') { tp.editing = null; return again(); }
     if (k === 'chip') { const inp = row.querySelector('input'); inp.value = inp.value.toUpperCase() === b.dataset.val ? '' : b.dataset.val; if (commitRow(panel)) again(); return; }
     if (k === 'save') return savePack(false);
+    if (k === 'home-go') { if (!commitRow(panel)) return again(); tp.view = 'home'; tp.inClass = false; return again(); }
+    if (k === 'cls-open') { if (!commitRow(panel)) return again(); openClass(Number(b.dataset.i)); return again(); }
+    if (k === 'cls-analysis') { selectSection(Number(b.dataset.i)); return packTab('analysis'); }
+    if (k === 'seg') { if (!commitRow(panel)) return again(); const v = b.dataset.v; if (tp.view === v && v !== 'today') flowStart(tp, v, FH); tp.view = v; tp.editing = null; return again(); }
+    if (k === 'att-go') { tp.inClass = true; tp.view = 'today'; }
     if (attClick(k, b, tp, { again, modal, toast, tp: () => APP.teacherPack })) return;
     if (poClick(k, b, tp, { again, toast, modal })) return;
     if (!commitRow(panel)) return again(); // a pill never throws away a half-typed row

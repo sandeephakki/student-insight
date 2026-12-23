@@ -60,7 +60,9 @@ body.explore-active #stepper{display:none!important}
 .t2-help-sep{height:1px;margin:6px 8px;background:var(--t2-line)}
 
 /* ───────── Shell: rails ───────── */
-#app-shell-body{margin-top:var(--content-top);height:calc(100dvh - var(--content-top) - 40px)}
+#app-shell-body{margin-top:var(--content-top)}
+@media (min-width:769px){#app-shell-body{height:calc(100dvh - var(--content-top) - 40px)}}
+@media (max-width:768px){#app-shell-body{height:auto}}
 #app-shell-body{grid-template-columns:var(--panel-start-width) var(--shell-divider-width) minmax(0,1fr) var(--shell-divider-width) var(--panel-end-width)}
 .shell-divider{display:block;background:var(--t2-rail)}
 .shell-divider:hover,.shell-divider.shell-divider-active{background:var(--t2-line)}
@@ -220,6 +222,29 @@ body.explore-active #footer{display:flex!important;position:fixed;left:0;right:0
   #topbar .t2-help-btn{padding-left:4px;padding-right:4px}
 }
 
+@media (max-width:420px){
+  #topbar{padding:0 6px;gap:3px}
+  #topbar .studin-tabs .studin-tab{padding-left:6px;padding-right:6px;font-size:12px}
+  #topbar #i18n-selector,#topbar #language-select{flex-basis:46px;width:46px;max-width:46px;font-size:12px}
+  #topbar .t2-help-btn{font-size:13px}
+}
+@media (max-width:380px){
+  #topbar .logo img{width:26px;height:26px}
+  #topbar .studin-tabs .studin-tab{padding-left:5px;padding-right:5px;font-size:11.5px}
+  #topbar #i18n-selector,#topbar #language-select{flex-basis:38px;width:38px;max-width:38px}
+  #topbar #theme-toggle{transform:scale(.9);transform-origin:center}
+}
+/* Narrow screens: the Features menu is a compact two-column tile grid instead of a long list of full-width rows */
+@media (max-width:768px){
+  #shell-rail-start .bucket-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:0;width:100%}
+  #shell-rail-start .bucket-row{margin:0;min-height:44px;min-width:0;padding:4px 10px;gap:6px;border-radius:10px;font-size:13px;overflow:hidden}
+  #shell-rail-start .bucket-row:has(.bucket-badge){flex-direction:column!important;align-items:flex-start!important;justify-content:center!important;gap:1px}
+  #shell-rail-start .bucket-row .bucket-icon,#shell-rail-start .bucket-row .bucket-desc{display:none}
+  #shell-rail-start .bucket-row .bucket-text{min-width:0;flex:1 1 auto}
+  #shell-rail-start .bucket-row .bucket-label{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13px;line-height:1.2}
+  #shell-rail-start .bucket-row .bucket-badge{flex:0 0 auto;white-space:nowrap;font-size:11px;line-height:1.3;color:var(--c-primary)}
+}
+
 /* Mockup footer credit and Home empty state */
 #footer{position:relative}
 #t2-credit{position:absolute;left:0;right:0;top:0;bottom:0;display:flex;align-items:center;justify-content:center;color:#c9d3e6;font-size:13px;pointer-events:none}
@@ -257,6 +282,17 @@ body.explore-active #footer{display:flex!important;position:fixed;left:0;right:0
   body.tp-open #sw-update-banner{bottom:var(--t2-bar-h)!important}
   body.tp-open #toast-wrap{bottom:calc(var(--t2-bar-h) + 12px)!important;inset-inline-end:12px!important}
 }
+/* Pack teachers on wider screens: the same three places (Home, Analysis, More) as a pill in the top bar; side panels hold my classes and today's periods. */
+@media (min-width:769px){
+  body.tp-open #stepper,body.tp-open #shell-breadcrumb{display:none!important}
+  body.tp-open #t2-bar{position:fixed;top:8px;left:210px;z-index:1100;display:flex;gap:4px;padding:3px;background:var(--c-surface,#fff);border:1px solid var(--t2-line,#e3e6ea);border-radius:99px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+  body.tp-open #t2-bar button{display:flex;flex-direction:row;align-items:center;gap:6px;padding:7px 18px;border-radius:99px;border:0;background:none;font:600 14px Inter,system-ui,sans-serif;color:var(--t2-muted,#6a7783);cursor:pointer}
+  body.tp-open #t2-bar button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  body.tp-open #t2-bar button.on{background:var(--c-primary-soft,#e3f1ec);color:var(--c-primary)}
+  body.tp-subject .bucket-row[data-arg=export],body.tp-subject .bucket-row[data-arg=smartplan],body.tp-subject .bucket-row[data-arg=scholarship]{display:none!important}
+  body.tp-open #env-badge{display:none}
+}
+@media (min-width:769px) and (max-width:1100px){body.tp-open #t2-bar button span{display:none}body.tp-open #t2-bar button{padding:7px 14px}}
 /* Careers (free app) on narrow screens: one column so nothing is cut off */
 @media (max-width:768px){
   #panel-explore .pathx-shell{grid-template-columns:minmax(0,1fr)!important}

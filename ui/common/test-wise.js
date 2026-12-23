@@ -41,8 +41,8 @@ export function buildTestWiseHtml(st, sel) {
   if (!tests || !tests.length) return '';
   const rows = tests.map((_, i) => testCells(st, i));
   sel = (sel === undefined || sel === null || sel === 'all') ? 'all' : parseInt(sel, 10);
-  const chip = (v, label) => `<button type="button" class="btn btn-sm ${v === sel ? 'btn-primary' : 'btn-secondary'}" data-action="pickTestView" data-arg="${esc(st.id)}|${v}">${esc(label)}</button>`;
-  const chips = `<div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 12px">${chip('all', tt('tw_overall_all','Overall (all tests)'))}${tests.map((t, i) => chip(i, t.name)).join('')}</div>`;
+  // plain table view only (no per-test tabs): the one table already lists every test and every subject
+  const chips = '';
   let body = '';
   if (sel === 'all') {
     const trs = rows.map((r, i) => {
@@ -106,7 +106,7 @@ export function buildSubjectTestBreakdownHtml(st) {
       }).join('')}</tbody></table></div>
       <div style="font-size:12px;color:var(--c-text3);margin-top:6px">${tt('tw_best','Best')}: ${esc(best.t)} (${r1(best.c.p)}%) · ${tt('tw_lowest_test','Room to grow')}: ${esc(worst.t)} (${r1(worst.c.p)}%)</div></details>` };
   }).filter(Boolean).sort((a, b) => a.avg - b.avg);
-  return items.length ? `<div class="card-title" style="margin-top:14px">${tt('tw_by_subject_title','Test-wise breakdown by subject')} <span style="font-weight:400;font-size:11px;color:var(--c-text3)">(${tt('tw_by_subject_hint','tap a subject to see its journey')})</span></div>${items.map(i => i.html).join('')}` : '';
+  return items.length ? `<div class="card-title" style="margin-top:14px">${tt('tw_by_subject_title','Test-wise breakdown by subject')} <span style="font-weight:400;font-size:11px;color:var(--c-text3)">(${tt('tw_by_subject_hint','tap a subject to see its journey')})</span></div>${items.map((it, n) => n === 0 ? it.html.replace('<details class="card"', '<details class="card" open') : it.html).join('')}` : '';
 }
 
 // Institution "One Subject": class average per test for that subject.

@@ -15,7 +15,7 @@
    no hostname or path string-matching needed anywhere in this file.
 ============================================================ */
 
-const CACHE_VERSION = 'sia-v12.58';
+const CACHE_VERSION = 'sia-v12.59';
 const CACHE_NAME    = CACHE_VERSION;
 
 // e.g. "https://studin.in/" on prod, or
@@ -149,6 +149,7 @@ const SHELL_ASSETS = [
   SCOPE + 'ui/teacher-pack/pack-attendance-ui.js',
   SCOPE + 'ui/teacher-pack/pack-briefing-ui.js',
   SCOPE + 'ui/teacher-pack/pack-flow-ui.js',
+  SCOPE + 'ui/teacher-pack/pack-home-ui.js',
   SCOPE + 'ui/teacher-pack/pack-notes-ui.js',
   SCOPE + 'ui/teacher-pack/pack-portion-ui.js',
   SCOPE + 'ui/teacher-pack/pack-report-ui.js',
@@ -307,8 +308,11 @@ self.addEventListener('fetch', event => {
   // exist for it.
   if (!event.request.url.startsWith(self.location.origin)) return;
 
+  // cache:'no-cache' = ask the server "has this changed?" every time (a cheap 304 when it has not). Without it the
+  // browser's own HTTP cache (GitHub Pages sends max-age=600) could hand back files up to 10 minutes old, so people saw the
+  // previous version of the screens first and the new one only minutes later.
   event.respondWith(
-    fetch(event.request)
+    fetch(event.request, { cache: 'no-cache' })
       .then(response => {
         if (response && response.status === 200) {
           const clone = response.clone();

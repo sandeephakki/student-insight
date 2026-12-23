@@ -196,6 +196,7 @@ async function goStep(step){
   // shows the decorated locked explanation in #panel-scholarship instead
   // of the real not-enabled/enabled content — see that file.
   APP.currentStep=step;
+  if(typeof window.updateFeaturesLock==="function")window.updateFeaturesLock();
   onStepChanged(step); // Insight|Explore tab state + #hash (core/explore-tabs.js)
   // BUG FIX (i18n-lock): analysis narrative (flag_reason_*, findings, AI
   // summaries) is generated once by computeAnalysis() and baked into

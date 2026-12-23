@@ -486,6 +486,8 @@ function openIndividualBucket(id){
   // buckets (Compare/Clusters/Top) already use.
   if(typeof setRightRail==="function") setRightRail("");
   if(typeof setShellRailOpen==="function") setShellRailOpen("end", false);
+  // the Export Reports block lives in #panel-export; leaving it open here showed it again under every other screen
+  if(id!=="export") $("#panel-export").hide();
   if(id==="report") return renderIndividualReportAnswer(st);
   if(id==="subjects") return renderIndividualSubjectsAnswer(st);
   if(id==="plan") return renderIndividualPlanAnswer(st);
@@ -598,16 +600,12 @@ function renderTargetScoreGap(studentId){
 }
 function renderIndividualSubjectsAnswer(st){
   const avgs=(st.analysis&&st.analysis.subjectAvgs)||{};
-  const rows=Object.entries(avgs).sort((a,b)=>a[1]-b[1]).map(([subj,val])=>`<div class="subject-row"><span>${esc(subj)}</span><span>${esc(String(val))}%</span></div>`).join("");
   const validTestCount=((st.analysis&&st.analysis.testAvgs)||[]).filter(v=>v!==null&&v!==undefined).length;
   const hasTrend=validTestCount>=2;
   const chartTitle=hasTrend?srT("card_progress_trend"):srT("card_subject_breakdown");
   $("#bucket-answer-screen").html(`
     <div class="bucket-answer-title">${esc(srT("bucket_subjects_marks_title",{name:st.name}))}</div>
-    <div class="bucket-answer-body">
-      <div class="subject-row-list">${rows||`<p>${esc(srT("val_no_subject_data_yet"))}</p>`}</div>
-    </div>
-    ${buildSubjectTestBreakdownHtml(st)}
+    ${buildSubjectTestBreakdownHtml(st)||`<div class="bucket-answer-body"><p>${esc(srT("val_no_subject_data_yet"))}</p></div>`}
     <div class="chart-container" style="margin-top:14px"><div class="card-title">${esc(chartTitle)}</div><canvas id="bucket-chart-student-trend2"></canvas></div>
   `).addClass("screen-fade-in").show();
   if(hasTrend){
@@ -623,13 +621,21 @@ function renderIndividualPlanAnswer(st){
   // as "here's what to think about" — a better fit next to the Recommendations
   // bucket's own "what to focus on" guidance than sandwiched between the
   // Progress Report's score table and its charts.
+  // One short statement per bullet (the four generators return paragraphs): split into sentences, drop repeats.
+  const ctx=getStudentContinuityContext(st.id);
+  const seen=new Set();
+  const points=[generateParentMessage(st,ctx),generateWhatChangedSummary(st,ctx),generateTrendFacts(st,ctx),generateHomePlan(st,ctx)]
+    .join(" ").split(/(?<=[.!?])\s+(?=[A-Z0-9"'(])/)
+    .map(t=>t.trim()).filter(t=>{
+      if(t.length<4)return false;
+      const k=t.toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+      if(seen.has(k))return false;
+      seen.add(k);return true;
+    });
   $("#bucket-answer-screen").html(`
-    <div class="bucket-answer-title">Recommendations — ${esc(st.name)}</div>
+    <div class="bucket-answer-title">${esc(srT("individual_bucket_plan_label"))} — ${esc(st.name)}</div>
     <div class="bucket-answer-body">
-      <p>${esc(generateParentMessage(st,getStudentContinuityContext(st.id)))}</p>
-      <p>${esc(generateWhatChangedSummary(st,getStudentContinuityContext(st.id)))}</p>
-      <p>${esc(generateTrendFacts(st,getStudentContinuityContext(st.id)))}</p>
-      <p>${esc(generateHomePlan(st,getStudentContinuityContext(st.id)))}</p>
+      <ul class="reco-bullets">${points.map(t=>`<li>${esc(t)}</li>`).join("")}</ul>
     </div>
   `).addClass("screen-fade-in").show();
 }

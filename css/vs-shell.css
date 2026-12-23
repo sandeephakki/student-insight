@@ -487,7 +487,11 @@
     min-height:calc(100vh - var(--content-top));
     margin-top:var(--content-top);
     padding-block-end:36px; /* room for the collapsed bottom strip */
+    padding-block-start:36px; /* room for the collapsed top strip, so the first lines are not hidden under it */
   }
+  body.shell-features-locked #shell-panel-start{opacity:.55;pointer-events:none}
+  body.shell-features-locked #shell-panel-start-toggle .shell-panel-toggle-hint{display:none}
+  body.shell-features-locked #shell-panel-start-toggle::after{content:attr(data-lock-hint);font-size:12px;font-style:italic;letter-spacing:.02em;margin-inline-start:8px}
   #app-shell-body #main{
     height:auto;
     overflow-y:visible;

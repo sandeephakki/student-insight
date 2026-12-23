@@ -16,7 +16,7 @@ export function attInit(tp) { tp.att = tp.att || { d: todayStr(), p: 1, openSub:
 const mySubjects = sec => sec.subjects.filter(s => (sec.subject_ids || []).includes(s.id));
 const subName = (sec, id) => sec.subjects.find(s => s.id === id)?.name || '';
 
-export function attendanceHtml(tp, sec) {
+export function attendanceHtml(tp, sec, opt) {
   const a = attInit(tp), st = tp.state, i = tp.sec, cfg = attCfg(st.payload), open = new Set(openPeriods(st, i, a.d));
   const h = getHeader(st, i, a.d, a.p), sum = periodSummary(st, i, a.d, a.p);
   const chips = Array.from({ length: cfg.periods }, (_, k) => k + 1).map(p => {
@@ -25,7 +25,7 @@ export function attendanceHtml(tp, sec) {
     return `<button type="button" class="tp-pill tp-per" data-tp="att-per" data-p="${p}" aria-pressed="${p === a.p}"><b>P${p}</b>${mark ? `<small>${mark}</small>` : ''}</button>`;
   }).join('');
   const date = `<div class="tp-datebar"><button type="button" class="tp-btn" data-tp="att-prev" aria-label="${esc(srT('tp_att_prev'))}">‹</button><label class="tp-date"><input type="date" id="tp-att-date" value="${esc(a.d)}" max="${esc(todayStr())}" aria-label="${esc(srT('tp_att_date'))}"><span>${esc(niceDate(a.d))}${a.d === todayStr() ? ` · ${esc(srT('tp_att_today'))}` : ''}</span></label><button type="button" class="tp-btn" data-tp="att-next" ${a.d >= todayStr() ? 'disabled' : ''} aria-label="${esc(srT('tp_att_next'))}">›</button></div>`;
-  const klass = st.payload.sections.length > 1 ? `<div class="tp-pills" role="group" style="margin-top:8px">${st.payload.sections.map((s, k) => `<button type="button" class="tp-pill" data-tp="sec" data-i="${k}" aria-pressed="${k === i}">${esc(s.class)}${s.section ? ' ' + esc(s.section) : ''}</button>`).join('')}</div>` : '';
+  const klass = !opt?.noClass && st.payload.sections.length > 1 ? `<div class="tp-pills" role="group" style="margin-top:8px">${st.payload.sections.map((s, k) => `<button type="button" class="tp-pill" data-tp="sec" data-i="${k}" aria-pressed="${k === i}">${esc(s.class)}${s.section ? ' ' + esc(s.section) : ''}</button>`).join('')}</div>` : '';
   const di = dayInfo(st.payload, a.d), calBanner = isOffDay(di) || di.status === 'half'
     ? `<div class="tp-hint tp-caloff" role="note">${esc(srT(di.status === 'holiday' ? 'tp_cal_holiday' : di.status === 'half' ? 'tp_cal_half' : 'tp_cal_off', { n: di.name }))}</div>` : '';
   let body;
@@ -51,10 +51,11 @@ export function attendanceHtml(tp, sec) {
   }
   const su = sufficiency(st, i);
   const foot = `<div class="tp-hint tp-asuff">${esc(su.enough ? srT('tp_att_enough') : srT('tp_att_building', { d: su.days, nd: su.need_days }))}</div>`;
-  return `<div class="card tp-att"><h3>${esc(srT('tp_att_title'))} · ${esc(sec.class)}${sec.section ? ' ' + esc(sec.section) : ''}</h3>${date}${calBanner}${klass}<div class="tp-pills tp-pers" role="group" aria-label="${esc(srT('tp_att_periods'))}">${chips}</div><div class="tp-abody">${body}</div></div>${foot}`;
+  return `<div class="card tp-att">${opt?.noClass ? '' : `<h3>${esc(srT('tp_att_title'))} · ${esc(sec.class)}${sec.section ? ' ' + esc(sec.section) : ''}</h3>`}${date}${calBanner}${klass}<div class="tp-pills tp-pers" role="group" aria-label="${esc(srT('tp_att_periods'))}">${chips}</div><div class="tp-abody">${body}</div></div>${foot}`;
 }
 
 export const ATT_CSS = `
+  .tp-pers{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.tp-pers::-webkit-scrollbar{display:none}.tp-pers .tp-pill{flex:none}
   .tp-datebar{display:flex;gap:8px;align-items:center;margin:6px 0 10px}.tp-datebar .tp-btn{padding:0 12px}.tp-date{position:relative;flex:1;display:flex;align-items:center;justify-content:center;min-height:44px;border:1.5px solid var(--c-border-strong,#d2d2d7);border-radius:10px;font-weight:700;background:var(--c-surface,#fff)}
   .tp-date input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}.tp-pers{margin:8px 0 12px}.tp-per{min-width:52px;padding:4px 10px;text-align:center}.tp-per small{display:inline;margin-left:3px;font-size:12px;color:var(--c-primary,#0F5C4E)}
   .tp-ahead{display:flex;align-items:center;gap:8px;margin:4px 0 8px}.tp-link{background:none;border:0;color:var(--c-primary,#0F5C4E);font-weight:700;text-decoration:underline;min-height:44px;padding:0 6px;cursor:pointer}

@@ -185,3 +185,14 @@
 .cr-chip:disabled{opacity:.45;cursor:default}
 .cr-chip-n{font-size:12px;opacity:.75}
 .cr-tags{color:var(--c-text2)}
+
+/* Career Explorer: courses list on narrow screens, a way back, a soft glow on the next step */
+.cr-ids{display:flex;flex-wrap:wrap;align-items:center;gap:var(--sp-2);position:sticky;top:0;z-index:2;background:var(--c-bg,#fff);padding:var(--sp-2) 0}
+.cr-back{white-space:nowrap}
+.cr-step.cr-next .cr-chip{animation:crGlow 2.4s ease-in-out infinite}
+@keyframes crGlow{0%,100%{box-shadow:0 0 0 0 rgba(15,92,75,0)}50%{box-shadow:0 0 0 4px rgba(15,92,75,.18)}}
+@media (prefers-reduced-motion:reduce){.cr-step.cr-next .cr-chip{animation:none}}
+.cr-exams{flex-direction:row;flex-wrap:wrap;gap:var(--sp-2)}
+.cr-exam{border:1px solid var(--c-border);border-radius:999px;padding:0 var(--sp-3)}
+.cr-examlink{min-height:36px;padding:var(--sp-1) 0;font-size:var(--fs-sm,13px);font-weight:500}
+@media (max-width:768px){#explore-courses,#explore-path{padding-left:var(--sp-3);padding-right:var(--sp-3);box-sizing:border-box}.cr-card{overflow-wrap:anywhere}.cr-go{width:100%;text-align:center}}

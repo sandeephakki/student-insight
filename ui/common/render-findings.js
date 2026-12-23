@@ -145,6 +145,7 @@ function openFinding(kind,studentId){
   const body=(reasons.length?reasons:[srT("bucket_all_good")]).map(r=>`<p>${esc(r)}</p>`).join("");
   $("#bucket-answer-screen").html(`
     <div class="bucket-answer-title">${esc(st.name)}</div>
+    <p class="bucket-tip">${esc(srT("bucket_student_tip"))}</p>
     <div class="bucket-answer-sub">${esc(srT("finding_summary_line",{avg:String(a.overallAvg),rank:String(a.rank),trend:a.trend?srT("val_trend_"+a.trend):"-"}))}</div>
     <div class="bucket-answer-body">${body}</div>
     <div class="chart-container" style="margin-top:14px"><div class="card-title">${esc(srT("finding_progress_trend_title"))}</div><canvas id="bucket-chart-finding-trend"></canvas></div>
@@ -268,6 +269,7 @@ function onBucketSubjectPick(name){
   const rowsHtml=rows.map(r=>`<div class="subject-row"><span>${esc(r.name)}</span><span>${esc(String(r.avg))}%</span></div>`).join("");
   $("#bucket-answer-screen").html(`
     <div class="bucket-answer-title">${esc(subject)}</div>
+    <p class="bucket-tip">${esc(srT("bucket_subject_tip"))}</p>
     <div class="bucket-answer-body">${summary}
       <div class="chart-container" style="margin-top:14px"><div class="card-title">${esc(srT("bucket_subject_distribution",{subject:subject}))}</div><canvas id="bucket-chart-subjectdist"></canvas></div>
       <div class="subject-row-list" style="margin-top:14px">${rowsHtml}</div>
